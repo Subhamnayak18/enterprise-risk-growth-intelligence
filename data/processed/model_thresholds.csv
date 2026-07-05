@@ -1,0 +1,4 @@
+model_name,threshold
+XGBoost,0.16
+Logistic Regression,0.475
+Random Forest,0.28

@@ -1,0 +1,31 @@
+category,forecast_month,forecasted_demand,baseline_forecast,forecast_level,model_used
+Beauty,2026-01-01,277,242,category,Seasonal trend model
+Beauty,2026-02-01,240,194,category,Seasonal trend model
+Beauty,2026-03-01,271,237,category,Seasonal trend model
+Books & Stationery,2026-01-01,57,49,category,Seasonal trend model
+Books & Stationery,2026-02-01,52,49,category,Seasonal trend model
+Books & Stationery,2026-03-01,57,52,category,Seasonal trend model
+Electronics,2026-01-01,548,459,category,Seasonal trend model
+Electronics,2026-02-01,486,408,category,Seasonal trend model
+Electronics,2026-03-01,530,454,category,Seasonal trend model
+Fashion,2026-01-01,2280,1925,category,Seasonal trend model
+Fashion,2026-02-01,2020,1606,category,Seasonal trend model
+Fashion,2026-03-01,2170,1828,category,Seasonal trend model
+Footwear,2026-01-01,225,193,category,Seasonal trend model
+Footwear,2026-02-01,213,176,category,Seasonal trend model
+Footwear,2026-03-01,222,181,category,Seasonal trend model
+Grocery,2026-01-01,382,320,category,Seasonal trend model
+Grocery,2026-02-01,346,285,category,Seasonal trend model
+Grocery,2026-03-01,350,297,category,Seasonal trend model
+Home & Kitchen,2026-01-01,717,613,category,Seasonal trend model
+Home & Kitchen,2026-02-01,603,472,category,Seasonal trend model
+Home & Kitchen,2026-03-01,679,567,category,Seasonal trend model
+Mobile Accessories,2026-01-01,332,286,category,Seasonal trend model
+Mobile Accessories,2026-02-01,306,250,category,Seasonal trend model
+Mobile Accessories,2026-03-01,333,280,category,Seasonal trend model
+Personal Care,2026-01-01,151,124,category,Seasonal trend model
+Personal Care,2026-02-01,135,116,category,Seasonal trend model
+Personal Care,2026-03-01,151,125,category,Seasonal trend model
+Sports,2026-01-01,55,42,category,Seasonal trend model
+Sports,2026-02-01,49,38,category,Seasonal trend model
+Sports,2026-03-01,50,43,category,Seasonal trend model

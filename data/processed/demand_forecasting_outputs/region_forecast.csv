@@ -1,0 +1,13 @@
+region,forecast_month,forecasted_demand,baseline_forecast,forecast_level,model_used
+East,2026-01-01,989,844,region,Prophet_or_fallback
+East,2026-02-01,887,722,region,Prophet_or_fallback
+East,2026-03-01,968,825,region,Prophet_or_fallback
+North,2026-01-01,1226,1031,region,Prophet_or_fallback
+North,2026-02-01,1108,897,region,Prophet_or_fallback
+North,2026-03-01,1184,1017,region,Prophet_or_fallback
+South,2026-01-01,1454,1227,region,Prophet_or_fallback
+South,2026-02-01,1275,1040,region,Prophet_or_fallback
+South,2026-03-01,1376,1163,region,Prophet_or_fallback
+West,2026-01-01,1355,1151,region,Prophet_or_fallback
+West,2026-02-01,1181,935,region,Prophet_or_fallback
+West,2026-03-01,1285,1059,region,Prophet_or_fallback
