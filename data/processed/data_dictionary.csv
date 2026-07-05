@@ -1,0 +1,68 @@
+table_name,column_name,description
+customers,customer_id,Unique customer identifier.
+customers,signup_date,Customer registration date.
+customers,home_location_id,Primary customer location linked to locations table.
+customers,customer_segment,"Synthetic segment: New, Regular, Power, Bargain."
+customers,acquisition_channel,Customer acquisition source.
+customers,avg_monthly_orders,Expected monthly order frequency.
+customers,customer_risk_profile,Simulated customer reliability signal.
+customers,customer_return_propensity,Simulated tendency to return products.
+customers,loyalty_tier,Synthetic loyalty tier.
+partners,partner_id,Unique partner/vendor identifier.
+partners,onboarding_date,Partner onboarding date.
+partners,primary_location_id,Primary partner operating location.
+partners,category_focus,Main product category handled by the partner.
+partners,avg_rating,Average customer rating for partner.
+partners,sla_adherence_rate,Percentage of orders meeting SLA expectation.
+partners,cancellation_rate,Historical partner cancellation percentage.
+partners,partner_failure_rate,Historical partner-linked failure percentage.
+partners,monthly_order_growth_rate,Recent monthly order growth rate.
+partners,inactive_days,Days since last meaningful activity.
+partners,monthly_capacity,Approximate monthly order handling capacity.
+partners,revenue_contribution_factor,Relative revenue contribution factor.
+partners,is_churned,Simulated partner churn label.
+partners,partner_status,"Active, Watchlist, or Churned."
+products,product_id,Unique product identifier.
+products,category,Product category.
+products,sub_category,Product sub-category.
+products,base_price,Base product price in INR.
+products,product_return_proneness,Product-level return tendency.
+products,product_risk_score,Product-level operational risk score.
+products,category_demand_weight,Demand weight used during synthetic sampling.
+products,is_fragile_or_fit_sensitive,"Flag for categories sensitive to damage, fit, or quality issues."
+locations,location_id,Unique location identifier.
+locations,city,City name.
+locations,region,Business region.
+locations,state,State name.
+locations,pincode,Synthetic pincode.
+locations,market_tier,"Metro, Tier 1, or Tier 2."
+locations,demand_index,Relative demand potential index.
+locations,cod_preference,Expected COD preference in location.
+locations,logistics_risk_score,Operational/logistics risk score.
+locations,avg_delivery_sla_days,Average expected delivery SLA.
+locations,expansion_potential_score,Demand-adjusted expansion opportunity signal.
+transactions,transaction_id,Unique transaction/order identifier.
+transactions,transaction_date,Transaction date.
+transactions,customer_id,Foreign key to customers table.
+transactions,partner_id,Foreign key to partners table.
+transactions,product_id,Foreign key to products table.
+transactions,location_id,Foreign key to locations table.
+transactions,quantity,Units purchased.
+transactions,transaction_value,Order value in INR.
+transactions,order_status,Delivered or Failed.
+transactions,is_failed,Failure label used for classification.
+transactions,failure_probability_simulated,Synthetic probability used to generate failure label.
+transactions,delivery_sla_days,Expected delivery SLA for transaction.
+payments,payment_id,Unique payment identifier.
+payments,transaction_id,Foreign key to transactions table.
+payments,payment_method,"COD, UPI, Credit Card, Debit Card, Wallet, or Net Banking."
+payments,payment_status,"Paid, Collected, Not Collected, Refunded, or Pending Refund."
+payments,payment_value,Payment amount in INR.
+payments,is_cod,COD flag.
+returns,return_id,Return identifier when a return occurs.
+returns,transaction_id,Foreign key to transactions table.
+returns,is_returned,Return label.
+returns,return_reason,Reason for return.
+returns,return_date,Date of return.
+returns,refund_amount,Refund amount in INR.
+returns,reverse_logistics_cost,Return logistics cost in INR.

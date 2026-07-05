@@ -1,0 +1,15 @@
+metric,value,notes
+customers_count,12000,Number of customers generated.
+partners_count,800,Number of partners generated.
+products_count,600,Number of products generated.
+locations_count,86,Number of pincode-level locations generated.
+transactions_count,100000,Number of transactions generated.
+date_min,2024-01-01,Earliest transaction date.
+date_max,2025-12-31,Latest transaction date.
+cod_share,0.7225,Target is around 0.72.
+failure_rate,0.0298,Target is around 0.03.
+return_rate_among_delivered,0.1824,Target is around 0.18.
+partner_churn_rate,0.12,Target is around 0.12.
+avg_transaction_value,1337.73,Average order value in INR.
+median_transaction_value,1094.23,Median order value in INR.
+total_transaction_value,133772599.28,Synthetic total transaction value.

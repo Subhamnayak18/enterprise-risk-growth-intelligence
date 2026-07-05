@@ -1,0 +1,601 @@
+product_id,category,sub_category,base_price,product_return_proneness,product_risk_score,category_demand_weight,is_fragile_or_fit_sensitive
+PRD00001,Electronics,Cables,1297.83,0.075,0.152,0.12,1
+PRD00002,Fashion,Ethnic Wear,663.84,0.282,0.175,0.24,1
+PRD00003,Fashion,Accessories,335.67,0.24,0.267,0.24,1
+PRD00004,Home & Kitchen,Cleaning,922.51,0.156,0.181,0.13,1
+PRD00005,Fashion,Ethnic Wear,525.41,0.328,0.23,0.24,1
+PRD00006,Mobile Accessories,Cases,1352.33,0.162,0.108,0.1,0
+PRD00007,Fashion,Winter Wear,631.95,0.315,0.233,0.24,1
+PRD00008,Electronics,Smart Devices,2500.0,0.151,0.119,0.12,1
+PRD00009,Home & Kitchen,Storage,785.5,0.232,0.196,0.13,1
+PRD00010,Home & Kitchen,Cookware,1609.89,0.088,0.118,0.13,1
+PRD00011,Fashion,Casual Wear,815.87,0.264,0.197,0.24,1
+PRD00012,Fashion,Casual Wear,864.01,0.295,0.193,0.24,1
+PRD00013,Personal Care,Wellness,366.7,0.113,0.144,0.06,0
+PRD00014,Fashion,Winter Wear,1110.11,0.292,0.406,0.24,1
+PRD00015,Beauty,Fragrance,780.01,0.03,0.103,0.09,0
+PRD00016,Home & Kitchen,Storage,923.84,0.199,0.19,0.13,1
+PRD00017,Electronics,Small Appliances,2032.87,0.153,0.153,0.12,1
+PRD00018,Home & Kitchen,Cookware,1001.9,0.117,0.145,0.13,1
+PRD00019,Footwear,Sneakers,1606.22,0.233,0.266,0.08,1
+PRD00020,Footwear,Sneakers,2200.0,0.29,0.28,0.08,1
+PRD00021,Electronics,Cables,1847.8,0.216,0.183,0.12,1
+PRD00022,Electronics,Smart Devices,2167.84,0.149,0.137,0.12,1
+PRD00023,Electronics,Audio,1492.87,0.142,0.185,0.12,1
+PRD00024,Home & Kitchen,Cookware,1171.55,0.152,0.266,0.13,1
+PRD00025,Mobile Accessories,Cases,755.76,0.17,0.139,0.1,0
+PRD00026,Fashion,Accessories,1067.72,0.351,0.3,0.24,1
+PRD00027,Electronics,Smart Devices,1906.22,0.2,0.209,0.12,1
+PRD00028,Books & Stationery,Art Supplies,525.25,0.095,0.118,0.04,0
+PRD00029,Fashion,Ethnic Wear,1800.0,0.222,0.172,0.24,1
+PRD00030,Home & Kitchen,Cleaning,1450.08,0.171,0.151,0.13,1
+PRD00031,Mobile Accessories,Chargers,948.29,0.125,0.154,0.1,0
+PRD00032,Fashion,Casual Wear,1185.25,0.234,0.243,0.24,1
+PRD00033,Fashion,Ethnic Wear,1800.0,0.293,0.272,0.24,1
+PRD00034,Fashion,Casual Wear,1087.9,0.283,0.308,0.24,1
+PRD00035,Personal Care,Bath,796.96,0.051,0.247,0.06,0
+PRD00036,Fashion,Accessories,846.78,0.323,0.377,0.24,1
+PRD00037,Fashion,Ethnic Wear,1316.01,0.292,0.239,0.24,1
+PRD00038,Fashion,Accessories,479.69,0.243,0.251,0.24,1
+PRD00039,Fashion,Ethnic Wear,977.71,0.335,0.264,0.24,1
+PRD00040,Grocery,Staples,326.05,0.031,0.077,0.1,0
+PRD00041,Electronics,Small Appliances,1116.7,0.191,0.217,0.12,1
+PRD00042,Beauty,Fragrance,501.36,0.062,0.072,0.09,0
+PRD00043,Grocery,Packaged Food,323.13,0.061,0.087,0.1,0
+PRD00044,Footwear,Sneakers,1291.99,0.291,0.178,0.08,1
+PRD00045,Fashion,Ethnic Wear,1312.96,0.252,0.26,0.24,1
+PRD00046,Footwear,Sneakers,1038.69,0.195,0.138,0.08,1
+PRD00047,Grocery,Packaged Food,809.07,0.073,0.135,0.1,0
+PRD00048,Fashion,Ethnic Wear,1800.0,0.223,0.175,0.24,1
+PRD00049,Mobile Accessories,Cases,793.35,0.135,0.152,0.1,0
+PRD00050,Footwear,Sports Shoes,1619.96,0.367,0.234,0.08,1
+PRD00051,Electronics,Audio,1582.82,0.19,0.2,0.12,1
+PRD00052,Personal Care,Grooming,858.3,0.123,0.094,0.06,0
+PRD00053,Home & Kitchen,Cleaning,1419.81,0.183,0.121,0.13,1
+PRD00054,Grocery,Beverages,827.67,0.02,0.097,0.1,0
+PRD00055,Sports,Outdoor,1904.23,0.123,0.098,0.04,0
+PRD00056,Home & Kitchen,Decor,1123.83,0.077,0.108,0.13,1
+PRD00057,Footwear,Formal,2200.0,0.206,0.164,0.08,1
+PRD00058,Electronics,Small Appliances,1551.4,0.171,0.16,0.12,1
+PRD00059,Footwear,Sports Shoes,1561.2,0.241,0.156,0.08,1
+PRD00060,Grocery,Staples,335.94,0.02,0.06,0.1,0
+PRD00061,Fashion,Winter Wear,804.49,0.29,0.236,0.24,1
+PRD00062,Home & Kitchen,Storage,671.17,0.119,0.095,0.13,1
+PRD00063,Electronics,Cables,709.13,0.168,0.123,0.12,1
+PRD00064,Fashion,Winter Wear,1800.0,0.262,0.23,0.24,1
+PRD00065,Fashion,Accessories,368.1,0.306,0.236,0.24,1
+PRD00066,Electronics,Small Appliances,2036.2,0.106,0.186,0.12,1
+PRD00067,Fashion,Casual Wear,1702.34,0.284,0.198,0.24,1
+PRD00068,Fashion,Accessories,1010.88,0.271,0.175,0.24,1
+PRD00069,Mobile Accessories,Power Banks,803.46,0.117,0.113,0.1,0
+PRD00070,Mobile Accessories,Chargers,1183.55,0.119,0.116,0.1,0
+PRD00071,Mobile Accessories,Chargers,617.51,0.125,0.102,0.1,0
+PRD00072,Electronics,Smart Devices,2500.0,0.119,0.148,0.12,1
+PRD00073,Personal Care,Bath,450.54,0.038,0.065,0.06,0
+PRD00074,Grocery,Beverages,538.68,0.063,0.052,0.1,0
+PRD00075,Fashion,Winter Wear,559.13,0.288,0.191,0.24,1
+PRD00076,Fashion,Casual Wear,658.46,0.308,0.347,0.24,1
+PRD00077,Mobile Accessories,Power Banks,1381.89,0.084,0.114,0.1,0
+PRD00078,Fashion,Ethnic Wear,884.62,0.274,0.204,0.24,1
+PRD00079,Beauty,Makeup,732.46,0.084,0.105,0.09,0
+PRD00080,Sports,Yoga,1733.45,0.052,0.039,0.04,0
+PRD00081,Fashion,Casual Wear,832.55,0.307,0.29,0.24,1
+PRD00082,Fashion,Accessories,1776.19,0.306,0.206,0.24,1
+PRD00083,Sports,Fitness,758.46,0.121,0.193,0.04,0
+PRD00084,Grocery,Beverages,686.65,0.069,0.105,0.1,0
+PRD00085,Fashion,Accessories,1030.08,0.315,0.22,0.24,1
+PRD00086,Personal Care,Oral Care,609.8,0.106,0.104,0.06,0
+PRD00087,Personal Care,Grooming,897.83,0.052,0.078,0.06,0
+PRD00088,Beauty,Skincare,515.6,0.157,0.193,0.09,0
+PRD00089,Grocery,Staples,895.67,0.045,0.107,0.1,0
+PRD00090,Electronics,Smart Devices,960.06,0.087,0.116,0.12,1
+PRD00091,Fashion,Ethnic Wear,1420.31,0.337,0.281,0.24,1
+PRD00092,Grocery,Beverages,722.04,0.02,0.112,0.1,0
+PRD00093,Electronics,Audio,600.0,0.149,0.123,0.12,1
+PRD00094,Grocery,Packaged Food,514.24,0.103,0.134,0.1,0
+PRD00095,Footwear,Sports Shoes,1293.71,0.256,0.206,0.08,1
+PRD00096,Fashion,Ethnic Wear,275.81,0.328,0.344,0.24,1
+PRD00097,Grocery,Staples,1047.69,0.02,0.156,0.1,0
+PRD00098,Fashion,Winter Wear,1513.6,0.309,0.201,0.24,1
+PRD00099,Personal Care,Wellness,394.9,0.144,0.156,0.06,0
+PRD00100,Electronics,Cables,1617.57,0.111,0.077,0.12,1
+PRD00101,Grocery,Staples,438.41,0.025,0.158,0.1,0
+PRD00102,Beauty,Haircare,925.46,0.059,0.14,0.09,0
+PRD00103,Home & Kitchen,Decor,1345.93,0.114,0.129,0.13,1
+PRD00104,Grocery,Snacks,634.2,0.043,0.126,0.1,0
+PRD00105,Mobile Accessories,Chargers,1600.0,0.096,0.145,0.1,0
+PRD00106,Beauty,Skincare,907.04,0.078,0.121,0.09,0
+PRD00107,Mobile Accessories,Chargers,956.71,0.119,0.1,0.1,0
+PRD00108,Sports,Fitness,1736.91,0.134,0.157,0.04,0
+PRD00109,Home & Kitchen,Cookware,2200.0,0.122,0.106,0.13,1
+PRD00110,Beauty,Haircare,805.14,0.056,0.183,0.09,0
+PRD00111,Fashion,Winter Wear,1378.71,0.28,0.299,0.24,1
+PRD00112,Footwear,Sandals,1579.99,0.251,0.183,0.08,1
+PRD00113,Beauty,Makeup,433.15,0.123,0.076,0.09,0
+PRD00114,Home & Kitchen,Cookware,1681.88,0.124,0.146,0.13,1
+PRD00115,Fashion,Winter Wear,655.42,0.292,0.238,0.24,1
+PRD00116,Personal Care,Wellness,463.46,0.106,0.171,0.06,0
+PRD00117,Home & Kitchen,Cleaning,720.38,0.186,0.3,0.13,1
+PRD00118,Mobile Accessories,Earphones,387.47,0.126,0.202,0.1,0
+PRD00119,Fashion,Accessories,948.29,0.319,0.252,0.24,1
+PRD00120,Sports,Fitness,461.99,0.12,0.133,0.04,0
+PRD00121,Fashion,Winter Wear,388.48,0.243,0.249,0.24,1
+PRD00122,Fashion,Accessories,1454.08,0.276,0.202,0.24,1
+PRD00123,Footwear,Sneakers,1692.45,0.255,0.231,0.08,1
+PRD00124,Personal Care,Bath,321.34,0.142,0.169,0.06,0
+PRD00125,Fashion,Accessories,903.79,0.26,0.301,0.24,1
+PRD00126,Home & Kitchen,Storage,1562.83,0.176,0.177,0.13,1
+PRD00127,Mobile Accessories,Chargers,918.38,0.159,0.186,0.1,0
+PRD00128,Personal Care,Wellness,715.92,0.088,0.2,0.06,0
+PRD00129,Home & Kitchen,Cleaning,1306.36,0.234,0.197,0.13,1
+PRD00130,Beauty,Fragrance,1229.35,0.113,0.191,0.09,0
+PRD00131,Mobile Accessories,Power Banks,1044.85,0.121,0.099,0.1,0
+PRD00132,Mobile Accessories,Power Banks,850.35,0.179,0.136,0.1,0
+PRD00133,Footwear,Formal,1480.8,0.218,0.23,0.08,1
+PRD00134,Beauty,Haircare,1090.1,0.152,0.154,0.09,0
+PRD00135,Fashion,Casual Wear,474.99,0.25,0.202,0.24,1
+PRD00136,Personal Care,Grooming,842.98,0.082,0.117,0.06,0
+PRD00137,Personal Care,Bath,1300.0,0.089,0.065,0.06,0
+PRD00138,Footwear,Sandals,1632.3,0.279,0.195,0.08,1
+PRD00139,Fashion,Accessories,444.57,0.273,0.238,0.24,1
+PRD00140,Fashion,Accessories,1067.75,0.304,0.301,0.24,1
+PRD00141,Mobile Accessories,Chargers,1151.83,0.133,0.147,0.1,0
+PRD00142,Fashion,Winter Wear,1031.43,0.28,0.253,0.24,1
+PRD00143,Sports,Team Sports,796.14,0.133,0.11,0.04,0
+PRD00144,Home & Kitchen,Cookware,2200.0,0.151,0.202,0.13,1
+PRD00145,Mobile Accessories,Cases,577.47,0.108,0.139,0.1,0
+PRD00146,Personal Care,Bath,504.45,0.024,0.13,0.06,0
+PRD00147,Home & Kitchen,Cookware,894.1,0.138,0.195,0.13,1
+PRD00148,Electronics,Small Appliances,2468.12,0.113,0.122,0.12,1
+PRD00149,Grocery,Snacks,226.44,0.029,0.074,0.1,0
+PRD00150,Grocery,Staples,599.33,0.02,0.071,0.1,0
+PRD00151,Home & Kitchen,Storage,1881.22,0.145,0.087,0.13,1
+PRD00152,Grocery,Snacks,1150.67,0.061,0.133,0.1,0
+PRD00153,Books & Stationery,Art Supplies,684.36,0.141,0.175,0.04,0
+PRD00154,Home & Kitchen,Decor,1031.66,0.187,0.231,0.13,1
+PRD00155,Fashion,Casual Wear,893.1,0.26,0.19,0.24,1
+PRD00156,Home & Kitchen,Cleaning,2200.0,0.141,0.181,0.13,1
+PRD00157,Home & Kitchen,Cookware,2200.0,0.142,0.171,0.13,1
+PRD00158,Fashion,Casual Wear,907.57,0.297,0.292,0.24,1
+PRD00159,Fashion,Ethnic Wear,1293.32,0.191,0.215,0.24,1
+PRD00160,Mobile Accessories,Cases,983.94,0.149,0.109,0.1,0
+PRD00161,Electronics,Small Appliances,2485.64,0.194,0.312,0.12,1
+PRD00162,Books & Stationery,Art Supplies,323.18,0.043,0.054,0.04,0
+PRD00163,Electronics,Smart Devices,2050.28,0.159,0.218,0.12,1
+PRD00164,Fashion,Casual Wear,1766.26,0.343,0.345,0.24,1
+PRD00165,Mobile Accessories,Earphones,1600.0,0.209,0.258,0.1,0
+PRD00166,Personal Care,Grooming,651.24,0.075,0.264,0.06,0
+PRD00167,Electronics,Small Appliances,1131.67,0.162,0.142,0.12,1
+PRD00168,Fashion,Casual Wear,1394.46,0.255,0.163,0.24,1
+PRD00169,Fashion,Ethnic Wear,424.14,0.308,0.202,0.24,1
+PRD00170,Beauty,Makeup,773.49,0.074,0.11,0.09,0
+PRD00171,Home & Kitchen,Decor,913.24,0.105,0.077,0.13,1
+PRD00172,Electronics,Smart Devices,1033.33,0.223,0.142,0.12,1
+PRD00173,Fashion,Casual Wear,733.04,0.255,0.29,0.24,1
+PRD00174,Home & Kitchen,Storage,1027.43,0.144,0.211,0.13,1
+PRD00175,Books & Stationery,School,900.0,0.02,0.113,0.04,0
+PRD00176,Grocery,Packaged Food,424.05,0.071,0.143,0.1,0
+PRD00177,Beauty,Haircare,542.49,0.13,0.181,0.09,0
+PRD00178,Fashion,Accessories,1481.85,0.259,0.211,0.24,1
+PRD00179,Electronics,Small Appliances,1613.77,0.2,0.188,0.12,1
+PRD00180,Electronics,Cables,1445.82,0.112,0.107,0.12,1
+PRD00181,Mobile Accessories,Earphones,1178.62,0.151,0.129,0.1,0
+PRD00182,Personal Care,Bath,737.0,0.02,0.085,0.06,0
+PRD00183,Personal Care,Grooming,487.66,0.089,0.113,0.06,0
+PRD00184,Sports,Outdoor,2000.0,0.13,0.156,0.04,0
+PRD00185,Sports,Yoga,1837.82,0.218,0.194,0.04,0
+PRD00186,Books & Stationery,Books,559.26,0.09,0.117,0.04,0
+PRD00187,Fashion,Ethnic Wear,1204.6,0.316,0.22,0.24,1
+PRD00188,Fashion,Accessories,1083.69,0.257,0.205,0.24,1
+PRD00189,Electronics,Small Appliances,1406.91,0.231,0.17,0.12,1
+PRD00190,Beauty,Makeup,710.71,0.143,0.12,0.09,0
+PRD00191,Fashion,Accessories,1094.36,0.273,0.318,0.24,1
+PRD00192,Footwear,Sports Shoes,1582.58,0.266,0.207,0.08,1
+PRD00193,Grocery,Packaged Food,573.58,0.141,0.104,0.1,0
+PRD00194,Beauty,Haircare,328.7,0.116,0.105,0.09,0
+PRD00195,Fashion,Accessories,1800.0,0.294,0.216,0.24,1
+PRD00196,Electronics,Smart Devices,1697.0,0.178,0.112,0.12,1
+PRD00197,Fashion,Winter Wear,1800.0,0.287,0.243,0.24,1
+PRD00198,Footwear,Sneakers,2200.0,0.21,0.219,0.08,1
+PRD00199,Grocery,Staples,1032.46,0.063,0.144,0.1,0
+PRD00200,Mobile Accessories,Earphones,1081.0,0.179,0.116,0.1,0
+PRD00201,Electronics,Smart Devices,655.11,0.202,0.161,0.12,1
+PRD00202,Home & Kitchen,Cookware,834.66,0.1,0.136,0.13,1
+PRD00203,Home & Kitchen,Cookware,1810.89,0.116,0.124,0.13,1
+PRD00204,Mobile Accessories,Chargers,618.42,0.216,0.153,0.1,0
+PRD00205,Mobile Accessories,Chargers,682.53,0.144,0.229,0.1,0
+PRD00206,Fashion,Winter Wear,657.63,0.278,0.21,0.24,1
+PRD00207,Books & Stationery,Art Supplies,454.11,0.077,0.085,0.04,0
+PRD00208,Fashion,Winter Wear,1800.0,0.274,0.289,0.24,1
+PRD00209,Personal Care,Wellness,450.5,0.02,0.128,0.06,0
+PRD00210,Fashion,Ethnic Wear,668.28,0.273,0.257,0.24,1
+PRD00211,Electronics,Smart Devices,814.88,0.143,0.154,0.12,1
+PRD00212,Footwear,Sandals,1740.07,0.307,0.23,0.08,1
+PRD00213,Fashion,Accessories,1800.0,0.3,0.188,0.24,1
+PRD00214,Home & Kitchen,Storage,916.3,0.081,0.117,0.13,1
+PRD00215,Home & Kitchen,Decor,529.27,0.089,0.082,0.13,1
+PRD00216,Electronics,Smart Devices,1936.98,0.166,0.16,0.12,1
+PRD00217,Mobile Accessories,Chargers,1274.29,0.197,0.179,0.1,0
+PRD00218,Footwear,Sneakers,1211.59,0.248,0.267,0.08,1
+PRD00219,Personal Care,Grooming,747.38,0.085,0.139,0.06,0
+PRD00220,Electronics,Small Appliances,710.12,0.167,0.15,0.12,1
+PRD00221,Beauty,Fragrance,1500.0,0.049,0.167,0.09,0
+PRD00222,Electronics,Smart Devices,1394.36,0.258,0.26,0.12,1
+PRD00223,Electronics,Audio,696.9,0.201,0.243,0.12,1
+PRD00224,Fashion,Accessories,638.45,0.296,0.22,0.24,1
+PRD00225,Books & Stationery,School,291.69,0.076,0.103,0.04,0
+PRD00226,Personal Care,Bath,570.26,0.116,0.139,0.06,0
+PRD00227,Mobile Accessories,Chargers,1268.76,0.181,0.215,0.1,0
+PRD00228,Beauty,Skincare,1500.0,0.122,0.13,0.09,0
+PRD00229,Beauty,Fragrance,623.86,0.12,0.175,0.09,0
+PRD00230,Beauty,Skincare,648.0,0.082,0.198,0.09,0
+PRD00231,Beauty,Skincare,1378.25,0.127,0.147,0.09,0
+PRD00232,Home & Kitchen,Storage,1933.93,0.175,0.131,0.13,1
+PRD00233,Fashion,Casual Wear,432.87,0.291,0.194,0.24,1
+PRD00234,Fashion,Winter Wear,1028.33,0.259,0.168,0.24,1
+PRD00235,Books & Stationery,School,249.95,0.062,0.124,0.04,0
+PRD00236,Home & Kitchen,Cleaning,2200.0,0.073,0.189,0.13,1
+PRD00237,Books & Stationery,Office Supplies,319.43,0.07,0.093,0.04,0
+PRD00238,Fashion,Casual Wear,950.42,0.324,0.293,0.24,1
+PRD00239,Beauty,Skincare,650.62,0.075,0.141,0.09,0
+PRD00240,Fashion,Accessories,1143.65,0.247,0.274,0.24,1
+PRD00241,Electronics,Smart Devices,1038.57,0.101,0.102,0.12,1
+PRD00242,Fashion,Winter Wear,1289.5,0.341,0.309,0.24,1
+PRD00243,Fashion,Accessories,632.27,0.204,0.214,0.24,1
+PRD00244,Personal Care,Grooming,866.58,0.092,0.129,0.06,0
+PRD00245,Electronics,Smart Devices,1776.8,0.18,0.179,0.12,1
+PRD00246,Grocery,Staples,632.66,0.033,0.047,0.1,0
+PRD00247,Home & Kitchen,Cookware,847.79,0.172,0.133,0.13,1
+PRD00248,Home & Kitchen,Decor,1273.38,0.186,0.163,0.13,1
+PRD00249,Beauty,Makeup,1500.0,0.1,0.063,0.09,0
+PRD00250,Fashion,Ethnic Wear,647.78,0.316,0.24,0.24,1
+PRD00251,Sports,Fitness,829.84,0.166,0.23,0.04,0
+PRD00252,Footwear,Sneakers,1885.7,0.297,0.379,0.08,1
+PRD00253,Mobile Accessories,Chargers,1600.0,0.134,0.104,0.1,0
+PRD00254,Home & Kitchen,Storage,1177.86,0.149,0.201,0.13,1
+PRD00255,Fashion,Ethnic Wear,605.52,0.31,0.277,0.24,1
+PRD00256,Books & Stationery,Office Supplies,526.27,0.057,0.183,0.04,0
+PRD00257,Electronics,Smart Devices,1112.86,0.161,0.132,0.12,1
+PRD00258,Fashion,Winter Wear,1010.92,0.257,0.233,0.24,1
+PRD00259,Electronics,Smart Devices,1177.87,0.252,0.21,0.12,1
+PRD00260,Footwear,Formal,1042.65,0.258,0.252,0.08,1
+PRD00261,Grocery,Staples,1200.0,0.058,0.229,0.1,0
+PRD00262,Mobile Accessories,Power Banks,1265.19,0.137,0.155,0.1,0
+PRD00263,Footwear,Sneakers,1131.49,0.231,0.148,0.08,1
+PRD00264,Fashion,Ethnic Wear,874.36,0.263,0.232,0.24,1
+PRD00265,Books & Stationery,Art Supplies,804.6,0.065,0.188,0.04,0
+PRD00266,Home & Kitchen,Storage,978.27,0.169,0.118,0.13,1
+PRD00267,Grocery,Beverages,853.7,0.02,0.077,0.1,0
+PRD00268,Fashion,Casual Wear,703.99,0.277,0.307,0.24,1
+PRD00269,Sports,Fitness,1231.42,0.115,0.132,0.04,0
+PRD00270,Electronics,Audio,1018.01,0.124,0.152,0.12,1
+PRD00271,Fashion,Winter Wear,827.92,0.253,0.196,0.24,1
+PRD00272,Home & Kitchen,Cookware,1097.04,0.14,0.125,0.13,1
+PRD00273,Fashion,Casual Wear,1508.72,0.288,0.183,0.24,1
+PRD00274,Fashion,Ethnic Wear,471.56,0.23,0.274,0.24,1
+PRD00275,Grocery,Staples,521.73,0.041,0.138,0.1,0
+PRD00276,Home & Kitchen,Decor,2182.16,0.113,0.133,0.13,1
+PRD00277,Books & Stationery,Art Supplies,900.0,0.024,0.035,0.04,0
+PRD00278,Electronics,Audio,1581.46,0.19,0.194,0.12,1
+PRD00279,Mobile Accessories,Power Banks,1512.0,0.215,0.205,0.1,0
+PRD00280,Home & Kitchen,Cookware,862.68,0.09,0.115,0.13,1
+PRD00281,Grocery,Beverages,736.15,0.082,0.12,0.1,0
+PRD00282,Grocery,Packaged Food,488.28,0.062,0.089,0.1,0
+PRD00283,Home & Kitchen,Cleaning,2019.2,0.161,0.178,0.13,1
+PRD00284,Books & Stationery,Office Supplies,418.05,0.065,0.101,0.04,0
+PRD00285,Electronics,Audio,1750.63,0.124,0.163,0.12,1
+PRD00286,Fashion,Ethnic Wear,910.4,0.222,0.163,0.24,1
+PRD00287,Grocery,Staples,894.9,0.034,0.106,0.1,0
+PRD00288,Footwear,Sneakers,2058.22,0.278,0.251,0.08,1
+PRD00289,Fashion,Accessories,1511.47,0.287,0.282,0.24,1
+PRD00290,Home & Kitchen,Storage,1611.81,0.168,0.123,0.13,1
+PRD00291,Personal Care,Bath,392.78,0.023,0.059,0.06,0
+PRD00292,Mobile Accessories,Earphones,487.08,0.142,0.204,0.1,0
+PRD00293,Sports,Fitness,980.19,0.174,0.172,0.04,0
+PRD00294,Beauty,Makeup,656.32,0.102,0.137,0.09,0
+PRD00295,Grocery,Snacks,814.1,0.02,0.101,0.1,0
+PRD00296,Electronics,Cables,733.87,0.086,0.14,0.12,1
+PRD00297,Books & Stationery,School,659.59,0.02,0.071,0.04,0
+PRD00298,Home & Kitchen,Cleaning,1598.0,0.184,0.231,0.13,1
+PRD00299,Mobile Accessories,Power Banks,596.16,0.16,0.16,0.1,0
+PRD00300,Home & Kitchen,Decor,1850.95,0.147,0.241,0.13,1
+PRD00301,Beauty,Fragrance,711.04,0.114,0.115,0.09,0
+PRD00302,Mobile Accessories,Earphones,535.25,0.163,0.219,0.1,0
+PRD00303,Beauty,Haircare,825.41,0.087,0.087,0.09,0
+PRD00304,Personal Care,Grooming,306.01,0.035,0.142,0.06,0
+PRD00305,Home & Kitchen,Cleaning,2200.0,0.171,0.151,0.13,1
+PRD00306,Grocery,Beverages,1069.78,0.044,0.05,0.1,0
+PRD00307,Electronics,Smart Devices,1988.81,0.137,0.168,0.12,1
+PRD00308,Home & Kitchen,Cookware,1601.21,0.222,0.183,0.13,1
+PRD00309,Home & Kitchen,Cookware,1554.62,0.168,0.131,0.13,1
+PRD00310,Fashion,Casual Wear,1090.78,0.323,0.307,0.24,1
+PRD00311,Fashion,Casual Wear,1452.0,0.216,0.168,0.24,1
+PRD00312,Grocery,Beverages,858.86,0.063,0.073,0.1,0
+PRD00313,Grocery,Beverages,282.52,0.044,0.092,0.1,0
+PRD00314,Grocery,Staples,317.23,0.046,0.103,0.1,0
+PRD00315,Fashion,Winter Wear,923.23,0.29,0.259,0.24,1
+PRD00316,Electronics,Cables,2247.47,0.128,0.132,0.12,1
+PRD00317,Fashion,Ethnic Wear,647.83,0.287,0.225,0.24,1
+PRD00318,Mobile Accessories,Cases,491.47,0.151,0.137,0.1,0
+PRD00319,Personal Care,Oral Care,363.16,0.021,0.058,0.06,0
+PRD00320,Electronics,Cables,1004.01,0.149,0.131,0.12,1
+PRD00321,Grocery,Snacks,638.53,0.077,0.137,0.1,0
+PRD00322,Fashion,Casual Wear,471.29,0.248,0.17,0.24,1
+PRD00323,Electronics,Small Appliances,1378.72,0.086,0.084,0.12,1
+PRD00324,Fashion,Winter Wear,518.21,0.23,0.236,0.24,1
+PRD00325,Electronics,Audio,1935.37,0.158,0.1,0.12,1
+PRD00326,Grocery,Beverages,679.75,0.065,0.113,0.1,0
+PRD00327,Personal Care,Wellness,688.33,0.123,0.098,0.06,0
+PRD00328,Fashion,Casual Wear,1800.0,0.312,0.255,0.24,1
+PRD00329,Beauty,Haircare,626.58,0.104,0.091,0.09,0
+PRD00330,Mobile Accessories,Power Banks,739.65,0.194,0.152,0.1,0
+PRD00331,Books & Stationery,Art Supplies,491.58,0.02,0.086,0.04,0
+PRD00332,Grocery,Beverages,734.06,0.022,0.062,0.1,0
+PRD00333,Electronics,Small Appliances,857.69,0.105,0.119,0.12,1
+PRD00334,Grocery,Packaged Food,1005.88,0.02,0.053,0.1,0
+PRD00335,Electronics,Cables,2040.28,0.074,0.095,0.12,1
+PRD00336,Sports,Fitness,1744.42,0.182,0.19,0.04,0
+PRD00337,Home & Kitchen,Cookware,1301.38,0.131,0.101,0.13,1
+PRD00338,Mobile Accessories,Earphones,858.7,0.19,0.206,0.1,0
+PRD00339,Fashion,Casual Wear,1800.0,0.305,0.197,0.24,1
+PRD00340,Home & Kitchen,Storage,1598.06,0.099,0.153,0.13,1
+PRD00341,Personal Care,Wellness,851.26,0.068,0.118,0.06,0
+PRD00342,Grocery,Packaged Food,672.09,0.048,0.037,0.1,0
+PRD00343,Home & Kitchen,Storage,689.03,0.078,0.104,0.13,1
+PRD00344,Books & Stationery,Books,618.11,0.02,0.093,0.04,0
+PRD00345,Footwear,Sneakers,1380.74,0.264,0.216,0.08,1
+PRD00346,Electronics,Audio,2485.03,0.13,0.19,0.12,1
+PRD00347,Beauty,Fragrance,390.16,0.137,0.126,0.09,0
+PRD00348,Home & Kitchen,Cookware,1726.54,0.145,0.1,0.13,1
+PRD00349,Grocery,Beverages,911.46,0.02,0.078,0.1,0
+PRD00350,Electronics,Audio,1500.31,0.136,0.177,0.12,1
+PRD00351,Electronics,Smart Devices,2500.0,0.163,0.131,0.12,1
+PRD00352,Personal Care,Wellness,505.89,0.058,0.07,0.06,0
+PRD00353,Books & Stationery,School,422.06,0.15,0.164,0.04,0
+PRD00354,Footwear,Sneakers,2200.0,0.194,0.221,0.08,1
+PRD00355,Sports,Outdoor,2000.0,0.161,0.168,0.04,0
+PRD00356,Mobile Accessories,Cases,380.12,0.184,0.213,0.1,0
+PRD00357,Mobile Accessories,Power Banks,1014.29,0.125,0.105,0.1,0
+PRD00358,Mobile Accessories,Earphones,576.8,0.199,0.183,0.1,0
+PRD00359,Home & Kitchen,Cleaning,1180.43,0.133,0.093,0.13,1
+PRD00360,Home & Kitchen,Cleaning,620.65,0.207,0.184,0.13,1
+PRD00361,Electronics,Cables,2500.0,0.144,0.174,0.12,1
+PRD00362,Grocery,Snacks,912.17,0.085,0.096,0.1,0
+PRD00363,Electronics,Cables,1553.01,0.161,0.166,0.12,1
+PRD00364,Electronics,Small Appliances,1556.68,0.116,0.079,0.12,1
+PRD00365,Grocery,Snacks,851.9,0.02,0.037,0.1,0
+PRD00366,Home & Kitchen,Cleaning,1295.63,0.115,0.161,0.13,1
+PRD00367,Fashion,Accessories,1156.26,0.231,0.193,0.24,1
+PRD00368,Footwear,Sports Shoes,532.86,0.197,0.254,0.08,1
+PRD00369,Personal Care,Oral Care,449.55,0.031,0.089,0.06,0
+PRD00370,Fashion,Casual Wear,923.33,0.273,0.254,0.24,1
+PRD00371,Fashion,Casual Wear,1384.56,0.274,0.243,0.24,1
+PRD00372,Electronics,Audio,1902.44,0.171,0.15,0.12,1
+PRD00373,Footwear,Sneakers,1218.47,0.305,0.246,0.08,1
+PRD00374,Footwear,Sandals,1748.14,0.364,0.27,0.08,1
+PRD00375,Fashion,Winter Wear,1800.0,0.253,0.204,0.24,1
+PRD00376,Mobile Accessories,Chargers,1600.0,0.135,0.097,0.1,0
+PRD00377,Fashion,Ethnic Wear,902.83,0.255,0.208,0.24,1
+PRD00378,Home & Kitchen,Decor,1171.14,0.089,0.138,0.13,1
+PRD00379,Sports,Fitness,1289.37,0.154,0.136,0.04,0
+PRD00380,Fashion,Casual Wear,1436.75,0.262,0.173,0.24,1
+PRD00381,Fashion,Ethnic Wear,672.57,0.244,0.275,0.24,1
+PRD00382,Home & Kitchen,Storage,816.91,0.194,0.145,0.13,1
+PRD00383,Grocery,Staples,532.53,0.122,0.143,0.1,0
+PRD00384,Books & Stationery,Books,236.94,0.02,0.115,0.04,0
+PRD00385,Sports,Yoga,1018.66,0.142,0.209,0.04,0
+PRD00386,Fashion,Ethnic Wear,1229.01,0.291,0.225,0.24,1
+PRD00387,Fashion,Ethnic Wear,847.01,0.251,0.188,0.24,1
+PRD00388,Footwear,Sandals,2200.0,0.247,0.203,0.08,1
+PRD00389,Electronics,Audio,1719.8,0.169,0.114,0.12,1
+PRD00390,Personal Care,Grooming,1300.0,0.091,0.145,0.06,0
+PRD00391,Grocery,Snacks,354.25,0.056,0.103,0.1,0
+PRD00392,Fashion,Winter Wear,1800.0,0.315,0.228,0.24,1
+PRD00393,Footwear,Sneakers,1090.0,0.254,0.161,0.08,1
+PRD00394,Fashion,Casual Wear,593.39,0.309,0.224,0.24,1
+PRD00395,Home & Kitchen,Cleaning,1508.27,0.207,0.195,0.13,1
+PRD00396,Beauty,Skincare,486.89,0.049,0.099,0.09,0
+PRD00397,Beauty,Fragrance,959.85,0.08,0.141,0.09,0
+PRD00398,Mobile Accessories,Cases,562.69,0.133,0.15,0.1,0
+PRD00399,Grocery,Beverages,230.29,0.02,0.112,0.1,0
+PRD00400,Sports,Fitness,1515.76,0.069,0.068,0.04,0
+PRD00401,Sports,Team Sports,702.05,0.088,0.061,0.04,0
+PRD00402,Beauty,Makeup,306.98,0.09,0.098,0.09,0
+PRD00403,Fashion,Accessories,1185.4,0.267,0.184,0.24,1
+PRD00404,Mobile Accessories,Cases,461.48,0.093,0.082,0.1,0
+PRD00405,Sports,Fitness,1844.88,0.146,0.147,0.04,0
+PRD00406,Electronics,Small Appliances,1632.46,0.148,0.11,0.12,1
+PRD00407,Home & Kitchen,Decor,2200.0,0.061,0.106,0.13,1
+PRD00408,Home & Kitchen,Storage,1040.46,0.141,0.209,0.13,1
+PRD00409,Fashion,Winter Wear,1800.0,0.301,0.234,0.24,1
+PRD00410,Grocery,Beverages,499.75,0.02,0.025,0.1,0
+PRD00411,Electronics,Audio,1147.4,0.172,0.162,0.12,1
+PRD00412,Footwear,Sneakers,1136.45,0.236,0.163,0.08,1
+PRD00413,Footwear,Sneakers,1554.12,0.298,0.218,0.08,1
+PRD00414,Footwear,Formal,1671.63,0.223,0.254,0.08,1
+PRD00415,Home & Kitchen,Storage,1400.86,0.176,0.154,0.13,1
+PRD00416,Electronics,Small Appliances,1914.81,0.126,0.18,0.12,1
+PRD00417,Mobile Accessories,Power Banks,1600.0,0.157,0.136,0.1,0
+PRD00418,Footwear,Formal,1392.18,0.264,0.183,0.08,1
+PRD00419,Beauty,Makeup,628.72,0.125,0.15,0.09,0
+PRD00420,Personal Care,Oral Care,947.57,0.051,0.096,0.06,0
+PRD00421,Fashion,Ethnic Wear,947.91,0.284,0.251,0.24,1
+PRD00422,Personal Care,Bath,673.04,0.057,0.075,0.06,0
+PRD00423,Fashion,Winter Wear,1226.65,0.258,0.222,0.24,1
+PRD00424,Fashion,Winter Wear,980.6,0.29,0.296,0.24,1
+PRD00425,Beauty,Haircare,1012.6,0.067,0.148,0.09,0
+PRD00426,Fashion,Casual Wear,953.67,0.337,0.254,0.24,1
+PRD00427,Fashion,Ethnic Wear,857.83,0.26,0.261,0.24,1
+PRD00428,Fashion,Winter Wear,1015.93,0.247,0.158,0.24,1
+PRD00429,Home & Kitchen,Decor,1285.14,0.109,0.105,0.13,1
+PRD00430,Mobile Accessories,Earphones,1064.81,0.141,0.186,0.1,0
+PRD00431,Fashion,Ethnic Wear,874.97,0.311,0.189,0.24,1
+PRD00432,Grocery,Staples,848.59,0.034,0.116,0.1,0
+PRD00433,Footwear,Sandals,1976.92,0.222,0.16,0.08,1
+PRD00434,Fashion,Winter Wear,1434.44,0.276,0.274,0.24,1
+PRD00435,Fashion,Casual Wear,1619.99,0.249,0.247,0.24,1
+PRD00436,Personal Care,Oral Care,793.87,0.04,0.055,0.06,0
+PRD00437,Footwear,Sandals,1074.3,0.307,0.19,0.08,1
+PRD00438,Beauty,Haircare,702.92,0.158,0.184,0.09,0
+PRD00439,Footwear,Sports Shoes,1500.03,0.304,0.326,0.08,1
+PRD00440,Fashion,Casual Wear,559.47,0.271,0.256,0.24,1
+PRD00441,Home & Kitchen,Cookware,1567.98,0.182,0.212,0.13,1
+PRD00442,Mobile Accessories,Cases,1052.26,0.163,0.103,0.1,0
+PRD00443,Electronics,Cables,819.22,0.254,0.204,0.12,1
+PRD00444,Mobile Accessories,Cases,1600.0,0.19,0.235,0.1,0
+PRD00445,Beauty,Haircare,574.78,0.111,0.078,0.09,0
+PRD00446,Mobile Accessories,Chargers,1115.99,0.235,0.261,0.1,0
+PRD00447,Home & Kitchen,Cleaning,2071.14,0.126,0.128,0.13,1
+PRD00448,Home & Kitchen,Cleaning,1279.03,0.195,0.193,0.13,1
+PRD00449,Fashion,Casual Wear,1800.0,0.302,0.412,0.24,1
+PRD00450,Fashion,Ethnic Wear,1800.0,0.253,0.235,0.24,1
+PRD00451,Mobile Accessories,Power Banks,1600.0,0.199,0.199,0.1,0
+PRD00452,Fashion,Accessories,1039.46,0.246,0.171,0.24,1
+PRD00453,Fashion,Casual Wear,1129.3,0.3,0.22,0.24,1
+PRD00454,Fashion,Accessories,448.55,0.248,0.227,0.24,1
+PRD00455,Fashion,Accessories,868.0,0.292,0.308,0.24,1
+PRD00456,Footwear,Formal,1028.42,0.218,0.207,0.08,1
+PRD00457,Home & Kitchen,Cleaning,767.92,0.156,0.248,0.13,1
+PRD00458,Sports,Team Sports,948.91,0.092,0.157,0.04,0
+PRD00459,Fashion,Ethnic Wear,852.18,0.348,0.244,0.24,1
+PRD00460,Grocery,Beverages,325.06,0.025,0.12,0.1,0
+PRD00461,Home & Kitchen,Decor,929.01,0.207,0.163,0.13,1
+PRD00462,Home & Kitchen,Cleaning,1255.78,0.14,0.147,0.13,1
+PRD00463,Personal Care,Wellness,839.67,0.082,0.11,0.06,0
+PRD00464,Sports,Outdoor,881.48,0.092,0.249,0.04,0
+PRD00465,Personal Care,Grooming,764.01,0.043,0.063,0.06,0
+PRD00466,Fashion,Casual Wear,1800.0,0.232,0.252,0.24,1
+PRD00467,Fashion,Winter Wear,1097.36,0.261,0.265,0.24,1
+PRD00468,Grocery,Snacks,530.64,0.038,0.159,0.1,0
+PRD00469,Electronics,Smart Devices,1957.86,0.152,0.128,0.12,1
+PRD00470,Mobile Accessories,Earphones,1279.21,0.135,0.12,0.1,0
+PRD00471,Beauty,Makeup,711.26,0.076,0.051,0.09,0
+PRD00472,Beauty,Fragrance,1169.89,0.038,0.046,0.09,0
+PRD00473,Footwear,Formal,473.19,0.189,0.193,0.08,1
+PRD00474,Mobile Accessories,Chargers,1083.43,0.122,0.169,0.1,0
+PRD00475,Fashion,Ethnic Wear,492.45,0.344,0.295,0.24,1
+PRD00476,Fashion,Accessories,1147.2,0.283,0.231,0.24,1
+PRD00477,Grocery,Packaged Food,535.25,0.033,0.117,0.1,0
+PRD00478,Home & Kitchen,Decor,1219.18,0.072,0.147,0.13,1
+PRD00479,Electronics,Small Appliances,1439.18,0.125,0.179,0.12,1
+PRD00480,Home & Kitchen,Decor,1763.94,0.083,0.078,0.13,1
+PRD00481,Mobile Accessories,Chargers,468.01,0.142,0.112,0.1,0
+PRD00482,Footwear,Sports Shoes,1382.98,0.326,0.274,0.08,1
+PRD00483,Beauty,Makeup,544.73,0.113,0.076,0.09,0
+PRD00484,Home & Kitchen,Cookware,1512.94,0.141,0.229,0.13,1
+PRD00485,Electronics,Cables,846.49,0.176,0.204,0.12,1
+PRD00486,Beauty,Haircare,924.13,0.115,0.137,0.09,0
+PRD00487,Electronics,Small Appliances,1975.02,0.16,0.156,0.12,1
+PRD00488,Beauty,Haircare,1500.0,0.135,0.114,0.09,0
+PRD00489,Grocery,Staples,928.35,0.076,0.106,0.1,0
+PRD00490,Fashion,Accessories,768.15,0.348,0.236,0.24,1
+PRD00491,Fashion,Winter Wear,682.58,0.251,0.192,0.24,1
+PRD00492,Fashion,Accessories,1142.12,0.26,0.18,0.24,1
+PRD00493,Personal Care,Oral Care,528.85,0.144,0.201,0.06,0
+PRD00494,Grocery,Snacks,611.57,0.111,0.092,0.1,0
+PRD00495,Fashion,Casual Wear,953.96,0.268,0.17,0.24,1
+PRD00496,Personal Care,Grooming,681.38,0.083,0.16,0.06,0
+PRD00497,Home & Kitchen,Cookware,910.53,0.197,0.183,0.13,1
+PRD00498,Home & Kitchen,Cookware,1474.02,0.103,0.121,0.13,1
+PRD00499,Books & Stationery,Art Supplies,565.19,0.02,0.039,0.04,0
+PRD00500,Fashion,Casual Wear,1793.14,0.285,0.21,0.24,1
+PRD00501,Fashion,Accessories,1204.36,0.351,0.33,0.24,1
+PRD00502,Grocery,Snacks,881.92,0.031,0.081,0.1,0
+PRD00503,Fashion,Casual Wear,257.13,0.287,0.28,0.24,1
+PRD00504,Grocery,Packaged Food,1200.0,0.072,0.113,0.1,0
+PRD00505,Fashion,Ethnic Wear,342.13,0.261,0.232,0.24,1
+PRD00506,Fashion,Casual Wear,897.49,0.299,0.305,0.24,1
+PRD00507,Fashion,Casual Wear,945.28,0.314,0.325,0.24,1
+PRD00508,Home & Kitchen,Cleaning,1757.42,0.175,0.138,0.13,1
+PRD00509,Fashion,Accessories,1431.7,0.282,0.228,0.24,1
+PRD00510,Fashion,Winter Wear,1800.0,0.234,0.166,0.24,1
+PRD00511,Personal Care,Bath,537.25,0.058,0.2,0.06,0
+PRD00512,Electronics,Smart Devices,942.29,0.158,0.133,0.12,1
+PRD00513,Home & Kitchen,Cleaning,980.43,0.171,0.163,0.13,1
+PRD00514,Fashion,Ethnic Wear,603.32,0.293,0.205,0.24,1
+PRD00515,Electronics,Small Appliances,1180.34,0.221,0.17,0.12,1
+PRD00516,Electronics,Cables,1509.54,0.129,0.163,0.12,1
+PRD00517,Grocery,Packaged Food,799.77,0.042,0.107,0.1,0
+PRD00518,Fashion,Ethnic Wear,669.97,0.215,0.185,0.24,1
+PRD00519,Personal Care,Wellness,1080.01,0.132,0.192,0.06,0
+PRD00520,Books & Stationery,Books,409.06,0.072,0.089,0.04,0
+PRD00521,Fashion,Ethnic Wear,1468.44,0.242,0.169,0.24,1
+PRD00522,Fashion,Ethnic Wear,765.36,0.252,0.172,0.24,1
+PRD00523,Fashion,Winter Wear,1686.94,0.292,0.247,0.24,1
+PRD00524,Grocery,Snacks,632.7,0.103,0.13,0.1,0
+PRD00525,Fashion,Accessories,1156.56,0.309,0.276,0.24,1
+PRD00526,Footwear,Sandals,1544.73,0.228,0.26,0.08,1
+PRD00527,Mobile Accessories,Cases,1293.47,0.136,0.233,0.1,0
+PRD00528,Footwear,Sports Shoes,1085.97,0.26,0.295,0.08,1
+PRD00529,Beauty,Skincare,725.18,0.094,0.151,0.09,0
+PRD00530,Sports,Fitness,791.57,0.166,0.2,0.04,0
+PRD00531,Fashion,Winter Wear,977.79,0.277,0.208,0.24,1
+PRD00532,Home & Kitchen,Storage,569.11,0.175,0.207,0.13,1
+PRD00533,Electronics,Cables,1178.53,0.167,0.209,0.12,1
+PRD00534,Books & Stationery,Office Supplies,572.56,0.114,0.21,0.04,0
+PRD00535,Beauty,Skincare,428.06,0.164,0.14,0.09,0
+PRD00536,Footwear,Sandals,1146.01,0.279,0.198,0.08,1
+PRD00537,Fashion,Accessories,876.27,0.329,0.227,0.24,1
+PRD00538,Sports,Team Sports,1131.05,0.209,0.313,0.04,0
+PRD00539,Beauty,Makeup,804.41,0.146,0.11,0.09,0
+PRD00540,Beauty,Skincare,849.6,0.122,0.139,0.09,0
+PRD00541,Sports,Outdoor,2000.0,0.106,0.101,0.04,0
+PRD00542,Home & Kitchen,Storage,1227.83,0.147,0.168,0.13,1
+PRD00543,Home & Kitchen,Cleaning,923.67,0.199,0.166,0.13,1
+PRD00544,Grocery,Beverages,1176.11,0.02,0.039,0.1,0
+PRD00545,Fashion,Winter Wear,495.68,0.251,0.156,0.24,1
+PRD00546,Electronics,Audio,987.09,0.099,0.077,0.12,1
+PRD00547,Fashion,Accessories,1361.34,0.25,0.213,0.24,1
+PRD00548,Fashion,Winter Wear,922.27,0.328,0.216,0.24,1
+PRD00549,Personal Care,Oral Care,353.54,0.104,0.171,0.06,0
+PRD00550,Grocery,Staples,568.26,0.146,0.147,0.1,0
+PRD00551,Electronics,Small Appliances,903.66,0.118,0.107,0.12,1
+PRD00552,Home & Kitchen,Cookware,979.76,0.151,0.123,0.13,1
+PRD00553,Home & Kitchen,Cleaning,1383.85,0.204,0.167,0.13,1
+PRD00554,Grocery,Beverages,453.56,0.026,0.055,0.1,0
+PRD00555,Books & Stationery,School,409.14,0.02,0.071,0.04,0
+PRD00556,Books & Stationery,Office Supplies,711.86,0.02,0.063,0.04,0
+PRD00557,Home & Kitchen,Cleaning,1467.78,0.096,0.225,0.13,1
+PRD00558,Electronics,Cables,2401.3,0.147,0.16,0.12,1
+PRD00559,Home & Kitchen,Decor,1445.5,0.2,0.25,0.13,1
+PRD00560,Beauty,Haircare,706.11,0.073,0.102,0.09,0
+PRD00561,Home & Kitchen,Cookware,1476.86,0.119,0.123,0.13,1
+PRD00562,Grocery,Snacks,774.14,0.059,0.152,0.1,0
+PRD00563,Beauty,Haircare,370.01,0.145,0.317,0.09,0
+PRD00564,Electronics,Audio,1149.98,0.185,0.193,0.12,1
+PRD00565,Electronics,Small Appliances,1289.17,0.116,0.118,0.12,1
+PRD00566,Home & Kitchen,Storage,364.47,0.122,0.105,0.13,1
+PRD00567,Fashion,Accessories,743.87,0.303,0.223,0.24,1
+PRD00568,Fashion,Ethnic Wear,1221.62,0.291,0.241,0.24,1
+PRD00569,Mobile Accessories,Chargers,678.9,0.123,0.157,0.1,0
+PRD00570,Home & Kitchen,Decor,836.45,0.13,0.12,0.13,1
+PRD00571,Fashion,Winter Wear,501.02,0.214,0.199,0.24,1
+PRD00572,Beauty,Makeup,445.06,0.167,0.194,0.09,0
+PRD00573,Mobile Accessories,Cases,512.07,0.185,0.148,0.1,0
+PRD00574,Electronics,Cables,600.0,0.155,0.185,0.12,1
+PRD00575,Footwear,Sneakers,1844.51,0.3,0.267,0.08,1
+PRD00576,Books & Stationery,Office Supplies,237.81,0.02,0.065,0.04,0
+PRD00577,Grocery,Packaged Food,253.42,0.115,0.167,0.1,0
+PRD00578,Grocery,Staples,705.52,0.104,0.096,0.1,0
+PRD00579,Fashion,Casual Wear,860.09,0.283,0.218,0.24,1
+PRD00580,Books & Stationery,Books,437.79,0.064,0.046,0.04,0
+PRD00581,Home & Kitchen,Cookware,1008.0,0.138,0.196,0.13,1
+PRD00582,Books & Stationery,Art Supplies,515.99,0.084,0.093,0.04,0
+PRD00583,Beauty,Makeup,760.54,0.128,0.215,0.09,0
+PRD00584,Fashion,Accessories,1175.62,0.299,0.195,0.24,1
+PRD00585,Fashion,Accessories,1663.23,0.372,0.26,0.24,1
+PRD00586,Mobile Accessories,Chargers,823.23,0.151,0.126,0.1,0
+PRD00587,Beauty,Fragrance,1104.73,0.092,0.096,0.09,0
+PRD00588,Fashion,Casual Wear,1471.36,0.272,0.196,0.24,1
+PRD00589,Mobile Accessories,Power Banks,754.91,0.147,0.123,0.1,0
+PRD00590,Footwear,Sneakers,1322.56,0.213,0.215,0.08,1
+PRD00591,Beauty,Haircare,726.27,0.117,0.139,0.09,0
+PRD00592,Home & Kitchen,Storage,1005.04,0.183,0.118,0.13,1
+PRD00593,Fashion,Accessories,1025.99,0.228,0.268,0.24,1
+PRD00594,Footwear,Formal,859.77,0.224,0.274,0.08,1
+PRD00595,Electronics,Smart Devices,796.25,0.225,0.215,0.12,1
+PRD00596,Personal Care,Wellness,1145.41,0.169,0.201,0.06,0
+PRD00597,Home & Kitchen,Decor,2200.0,0.132,0.296,0.13,1
+PRD00598,Beauty,Skincare,810.35,0.098,0.247,0.09,0
+PRD00599,Electronics,Audio,1548.9,0.164,0.12,0.12,1
+PRD00600,Fashion,Casual Wear,1800.0,0.317,0.263,0.24,1
