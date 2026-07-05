@@ -1,0 +1,70 @@
+# -----------------------------
+# Python environment
+# -----------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# -----------------------------
+# Secrets / environment files
+# -----------------------------
+.env
+.env.local
+.streamlit/secrets.toml
+
+# -----------------------------
+# Logs / temporary files
+# -----------------------------
+logs/
+*.log
+*.tmp
+*.temp
+
+# -----------------------------
+# OS / editor files
+# -----------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# -----------------------------
+# Backup folders
+# -----------------------------
+notebooks_backup/
+
+# -----------------------------
+# Local databases / regenerated large intermediates
+# -----------------------------
+data/processed/local_analytics.db
+data/processed/modeling_dataset.csv
+data/processed/eda_analysis_dataset.csv
+
+# -----------------------------
+# Power BI temporary files
+# -----------------------------
+*.pbitmp
+
+# -----------------------------
+# Excel temporary files
+# -----------------------------
+~$*.xlsx
+~$*.xlsm
+
+# -----------------------------
+# Build / distribution
+# -----------------------------
+dist/
+build/
+*.egg-info/
