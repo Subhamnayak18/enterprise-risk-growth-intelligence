@@ -1,0 +1,5 @@
+repeat_segment,customers,avg_orders_per_customer,revenue,avg_failure_rate,avg_return_rate
+Power repeat,7212,11.91,114813546.2,0.03,0.1775
+Repeat,3764,3.56,18068087.54,0.0335,0.1791
+One-time,662,1.0,890965.54,0.0363,0.1813
+No order,362,0.0,,,

@@ -1,0 +1,2 @@
+total_transactions,total_transaction_value,average_order_value,failure_rate,cod_share,return_rate_among_delivered,failed_transaction_value,refund_loss
+100000,133772599.28,1337.73,0.0298,0.7225,0.1824,4435845.38,21620637.35
