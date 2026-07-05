@@ -1,161 +1,190 @@
 # Enterprise Risk & Growth Intelligence Platform
 
-## Subtitle
-Predictive Analytics, Partner Health Scoring, Demand Forecasting & Decision Intelligence
+**End-to-end marketplace analytics project using Python, SQL, Machine Learning, Power BI, and Streamlit.**
 
-## Executive Summary
-This project is an end-to-end analytics and decision-intelligence platform for a fast-growing marketplace business. It predicts transaction/order failure risk, monitors partner/vendor health, forecasts regional demand, explains model decisions, recommends business interventions, and designs A/B experiments to validate impact.
+This project simulates how a marketplace or e-commerce business can monitor transaction risk, track partner health, forecast demand, prioritize business actions, and evaluate intervention ROI.
 
-> Note: This project uses synthetic but realistic business data. Any impact, savings, or benchmarks shown in this repository are simulated for portfolio and learning purposes.
+> This is a portfolio project built using realistic synthetic data. No confidential or company-owned data is used.
 
-## Business Problem
-Marketplace businesses face operational leakage from failed transactions, partner churn, poor demand visibility, and reactive decision-making. This platform solves the problem by connecting risk analytics, partner intelligence, demand forecasting, explainability, recommendations, and experimentation into one decision layer.
+---
 
-## Key Business Questions
-1. Which transactions are likely to fail?
-2. Why are those transactions risky?
-3. Which partners/vendors are becoming unhealthy?
-4. Which regions have the highest future demand?
-5. What action should the business take next?
-6. How should those actions be tested using A/B experiments?
+## Project Summary
 
-## Tech Stack
-- Python
-- SQL
-- Azure SQL Database
-- Excel
-- Power BI
-- Streamlit
-- Pandas, NumPy
-- Scikit-learn, XGBoost
-- Prophet
-- SHAP
-- Matplotlib, Seaborn
-- DAX
-- Jupyter Notebook
-- VS Code
-- GitHub
+Marketplace businesses often lose revenue because of failed transactions, high COD dependency, product returns, weak partner performance, and poor demand visibility.
 
-## Project Modules
+I built this project to create a full decision intelligence workflow:
+
+1. Generate realistic marketplace data  
+2. Validate business KPIs in Excel  
+3. Run SQL analytics  
+4. Explore patterns using Python  
+5. Build a transaction failure prediction model  
+6. Score partner/vendor health  
+7. Forecast city and category-level demand  
+8. Explain model drivers  
+9. Generate business recommendations  
+10. Simulate ROI  
+11. Design A/B experiments  
+12. Build Power BI dashboards  
+13. Build a Streamlit decision app  
+
+The final result is a complete analytics product, not just a model or dashboard.
+
+---
+
+## Business Problems Solved
+
+This project answers questions such as:
+
+- Which transactions are likely to fail?
+- Which payment methods create higher operational risk?
+- Which cities or regions show higher failure or demand patterns?
+- Which partners are healthy, at risk, or churned?
+- Which product categories drive more returns?
+- Where should the business expand next?
+- Which interventions should be prioritized?
+- Will interventions create positive ROI?
+- How can recommendations be tested using A/B experiments?
+
+---
+
+## Main Modules
 
 ### 1. Transaction Failure Risk Engine
-Builds classification models to estimate failure probability and segment orders into Low, Medium, and High Risk.
 
-### 2. Partner/Vendor Health Intelligence Engine
-Creates a weighted Partner Health Score and segments partners into Champions, Stable, At-risk, and Churned.
+A machine learning model predicts transaction failure risk and assigns each transaction into risk segments.
 
-### 3. Regional Demand Forecasting Engine
-Forecasts future demand by region, city, pincode, and product category using time-series methods.
+Outputs include:
 
-### 4. Action Recommendation Layer
-Converts model outputs into business recommendations such as prepaid nudges, confirmation calls, partner outreach, and regional expansion actions.
+- Failure probability
+- Risk segment
+- Transaction risk score
+- Revenue at risk
+- High-risk transaction queue
 
-### 5. Model Explainability Layer
-Uses SHAP and feature importance to explain transaction-level and global model risk drivers.
+Models compared:
 
-### 6. A/B Testing & Experiment Design
-Designs experiments to validate whether recommended interventions reduce failures without harming conversion.
+- Logistic Regression
+- Random Forest
+- XGBoost
 
-## Repository Structure
+Recall was prioritized because missing a truly risky transaction can be more costly than flagging extra cases for review.
+
+---
+
+### 2. Partner Health Scoring
+
+A weighted Partner Health Score was created to monitor vendor/partner performance.
+
+The score uses:
+
+- Growth
+- SLA performance
+- Rating
+- Failure control
+- Activity level
+
+Partner segments:
+
+- Champions
+- Stable partners
+- At-risk partners
+- Churned partners
+
+---
+
+### 3. Demand Forecasting
+
+Demand forecasting was built for regional and category-level planning.
+
+Outputs include:
+
+- Forecasted demand trend
+- Forecast demand by city
+- Forecast demand by region
+- Forecast demand by category
+- Expansion opportunity score
+- Top expansion cities
+
+---
+
+### 4. Recommendation Engine
+
+The recommendation layer converts analytics outputs into business actions.
+
+Examples:
+
+- Prepaid nudges for high-risk COD transactions
+- Confirmation calls for risky orders
+- Partner outreach for at-risk vendors
+- Regional expansion actions
+- Operational improvement suggestions
+
+Each recommendation includes:
+
+- Priority band
+- Priority score
+- Business owner
+- Expected impact
+- Recommended action
+
+---
+
+### 5. ROI Simulation
+
+The ROI module estimates whether interventions are financially worth doing.
+
+Metrics include:
+
+- Gross savings
+- Intervention cost
+- Net savings
+- ROI percentage
+
+One key insight from the simulation: broad interventions can become unprofitable. Targeted interventions on high-risk and high-value cases are more practical.
+
+---
+
+### 6. A/B Testing Design
+
+An experiment design was created to validate whether interventions reduce transaction failures.
+
+The A/B testing plan includes:
+
+- Control and treatment groups
+- Primary metric
+- Secondary metrics
+- Guardrail metrics
+- Sample size logic
+- SQL query templates
+
+---
+
+## Power BI Dashboard
+
+A complete 5-page Power BI dashboard was created.
+
+Dashboard pages:
+
+1. Executive Dashboard  
+2. Risk Dashboard  
+3. Partner Health Dashboard  
+4. Demand Forecast Dashboard  
+5. Decision Intelligence Dashboard  
+
+The dashboard includes:
+
+- KPI cards
+- Slicers
+- Trend charts
+- Risk segmentation
+- Partner health visuals
+- Demand forecast visuals
+- Recommendation analysis
+- ROI scenario analysis
+- Conditional formatting
+
+Power BI file:
+
 ```text
-enterprise-risk-growth-intelligence/
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── external/
-├── notebooks/
-├── sql/
-├── src/
-├── dashboards/
-├── streamlit_app/
-├── reports/
-├── images/
-├── models/
-├── logs/
-├── README.md
-├── requirements.txt
-├── .gitignore
-└── LICENSE
-```
-
-## Current Status
-- [x] Phase 1: Business Case Study
-- [x] Phase 2: Project Setup
-- [ ] Phase 3: Data Generation
-- [ ] Phase 4: Excel Validation
-- [ ] Phase 5: Azure SQL Database Setup
-- [ ] Phase 6: SQL Analytics
-- [ ] Phase 7: Python EDA
-- [ ] Phase 8: Feature Engineering
-- [ ] Phase 9: Failure Prediction Model
-- [ ] Phase 10: Partner Health Score
-- [ ] Phase 11: Demand Forecasting
-- [ ] Phase 12: Model Explainability
-- [ ] Phase 13: Recommendation Engine
-- [ ] Phase 14: ROI Simulation
-- [ ] Phase 15: A/B Testing Design
-- [ ] Phase 16: Power BI Dashboard
-- [ ] Phase 17: Streamlit App
-- [ ] Phase 18: Final README
-- [ ] Phase 19: CV & Interview Materials
-
-## How to Run
-
-### 1. Clone the repository
-```bash
-git clone <your-github-repo-url>
-cd enterprise-risk-growth-intelligence
-```
-
-### 2. Create virtual environment
-```bash
-python -m venv .venv
-```
-
-### 3. Activate virtual environment
-
-Windows:
-```bash
-.venv\Scripts\activate
-```
-
-Mac/Linux:
-```bash
-source .venv/bin/activate
-```
-
-### 4. Install dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 5. Launch Jupyter
-```bash
-jupyter notebook
-```
-
-### 6. Run Streamlit app
-```bash
-streamlit run streamlit_app/app.py
-```
-
-## Business Impact
-The platform is designed to simulate how a company can reduce preventable transaction failures, identify at-risk partners early, forecast regional demand, prioritize interventions, and validate actions through experiments.
-
-## Skills Demonstrated
-- Business case framing
-- KPI design
-- Data modeling
-- SQL analytics
-- Python analytics
-- Machine learning classification
-- Time-series forecasting
-- Explainable AI
-- Power BI dashboard design
-- A/B testing design
-- ROI simulation
-- Streamlit deployment
-- GitHub project documentation
-
-## Disclaimer
-This is a portfolio project using synthetic data. It is not based on confidential or proprietary data from any company.
+dashboards/powerbi_dashboard.pbix
