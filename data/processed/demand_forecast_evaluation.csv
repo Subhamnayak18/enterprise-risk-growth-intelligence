@@ -1,0 +1,35 @@
+region,baseline_mape,model_mape,baseline_rmse,model_rmse,improvement_pct,forecast_level,category,city
+East,16.73,10.1,201.11,147.25,39.59,region,,
+North,16.24,8.17,225.95,154.63,49.71,region,,
+South,17.25,11.41,312.76,291.1,33.88,region,,
+West,16.35,8.91,265.1,232.82,45.53,region,,
+,16.69,6.13,51.49,32.05,63.26,category,Beauty,
+,10.5,18.03,7.77,17.16,-71.68,category,Books & Stationery,
+,13.73,11.6,96.64,105.7,15.46,category,Electronics,
+,17.8,10.11,492.8,407.38,43.16,category,Fashion,
+,21.2,13.58,56.87,42.74,35.93,category,Footwear,
+,15.15,6.87,68.77,46.2,54.64,category,Grocery,
+,15.02,8.1,125.16,83.26,46.08,category,Home & Kitchen,
+,16.43,10.83,74.18,64.18,34.07,category,Mobile Accessories,
+,17.86,11.97,35.01,26.11,32.97,category,Personal Care,
+,29.81,27.47,22.73,21.87,7.87,category,Sports,
+,22.42,12.68,92.49,63.94,43.42,city,,Ahmedabad
+,20.98,12.8,98.83,66.59,39.01,city,,Bengaluru
+,13.0,14.87,42.56,49.18,-14.35,city,,Bhubaneswar
+,18.16,9.71,48.63,28.42,46.54,city,,Chandigarh
+,20.41,17.71,67.83,69.36,13.21,city,,Chennai
+,21.82,13.49,66.15,51.64,38.15,city,,Coimbatore
+,13.78,9.18,35.46,39.92,33.35,city,,Delhi
+,15.58,8.96,62.51,45.37,42.5,city,,Gurugram
+,15.17,5.9,20.28,9.31,61.14,city,,Guwahati
+,13.4,13.52,65.75,79.64,-0.9,city,,Hyderabad
+,19.13,7.4,52.96,22.87,61.32,city,,Jaipur
+,9.89,16.82,39.11,46.84,-70.11,city,,Kochi
+,16.89,11.38,63.98,49.44,32.6,city,,Kolkata
+,13.95,12.01,36.46,42.95,13.92,city,,Lucknow
+,18.45,16.83,87.3,92.24,8.79,city,,Mumbai
+,9.92,9.03,16.41,15.29,8.9,city,,Nagpur
+,18.49,5.79,49.43,19.84,68.68,city,,Patna
+,13.15,19.23,57.36,69.78,-46.22,city,,Pune
+,20.75,16.75,30.12,24.96,19.27,city,,Ranchi
+,18.34,9.74,47.29,35.04,46.89,city,,Surat

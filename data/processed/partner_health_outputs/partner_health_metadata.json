@@ -1,0 +1,23 @@
+{
+  "phase": "Phase 10 - Partner Health Score",
+  "formula": {
+    "growth_score": 0.3,
+    "sla_score": 0.25,
+    "rating_score": 0.2,
+    "failure_control_score": 0.15,
+    "activity_score": 0.1
+  },
+  "segments": {
+    "Champions": "partner_health_score >= 80 and not churned",
+    "Stable": "60 <= partner_health_score < 80 and not churned",
+    "At-risk": "partner_health_score < 60 and not churned",
+    "Churned": "is_churned = 1, partner_status = Churned, or inactive_days >= 120"
+  },
+  "rows_scored": 800,
+  "average_partner_health_score": 66.18,
+  "output_files": [
+    "data/processed/partner_health_score.csv",
+    "data/processed/partner_intervention_recommendations.csv",
+    "reports/phase10_partner_health_report.md"
+  ]
+}

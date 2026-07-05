@@ -1,0 +1,6 @@
+score_component,weight,business_logic
+Growth Score,30%,Rewards positive order growth and penalizes demand decline.
+SLA Score,25%,Rewards partners who consistently meet delivery/service commitments.
+Rating Score,20%,Captures customer satisfaction and seller quality.
+Failure Control Score,15%,Penalizes partners linked with high failed transactions.
+Activity Score,10%,Penalizes inactivity and low recent order activity.
