@@ -1,0 +1,5 @@
+customer_segment,transactions,unique_customers,transaction_value,avg_order_value,failure_rate,return_rate_delivered,cod_share
+Regular,40070.0,5109.0,53683438.06,1339.74,0.0288,0.1833,0.7392
+Power,35095.0,1792.0,46855628.13,1335.11,0.0259,0.1772,0.6632
+Bargain,15443.0,1759.0,20636954.33,1336.33,0.0374,0.1926,0.8092
+New,9392.0,2978.0,12596578.76,1341.2,0.0361,0.1816,0.7304

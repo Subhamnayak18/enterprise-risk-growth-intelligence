@@ -1,0 +1,11 @@
+insight_area,insight
+Overall scale,"The dataset contains 100,000 transactions with total simulated transaction value of ₹133,772,599.28."
+COD dependency,"COD share is 72.25%, which is important because COD is usually more operationally risky than prepaid methods."
+Failure risk,Overall failure rate is 2.98%; this becomes the baseline for the risk prediction model.
+Return risk,Return rate among delivered orders is 18.24%; this affects refund loss and reverse logistics cost.
+Payment method risk,COD has the highest observed failure rate at 3.56%.
+Category return risk,Fashion has the highest delivered-order return rate at 20.91%.
+Regional demand,Bengaluru contributes the highest transaction value among cities in this synthetic dataset.
+Regional risk,Guwahati has the highest city-level failure rate at 4.26%.
+Seasonality,"2025-10 has the highest transaction volume, showing demand seasonality in the generated data."
+Value risk,The >2000 transaction value band has the highest failure rate at 4.19%.

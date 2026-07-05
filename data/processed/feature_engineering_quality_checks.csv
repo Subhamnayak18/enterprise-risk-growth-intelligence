@@ -1,0 +1,9 @@
+check,value,status
+rows_in_modeling_dataset,100000.0,OK
+target_failure_rate,0.0298,OK
+feature_count,122.0,OK
+failure_probability_simulated_excluded,1.0,OK
+payment_status_excluded,1.0,OK
+order_status_excluded,1.0,OK
+missing_values_in_features,0.0,OK
+duplicate_transaction_ids,0.0,OK

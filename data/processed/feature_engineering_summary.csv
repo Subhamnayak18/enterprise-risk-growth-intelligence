@@ -1,0 +1,123 @@
+feature_name,feature_group,business_reason,leakage_control
+acquisition_channel_Affiliate,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+acquisition_channel_Organic,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+acquisition_channel_Paid Ads,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+acquisition_channel_Referral,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+acquisition_channel_Social,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+activity_score,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+avg_delivery_sla_days,Location/logistics,"Captures regional demand, delivery difficulty, and logistics risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+avg_monthly_orders,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+avg_rating,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+base_price,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+cancellation_rate,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+category_Beauty,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_Books & Stationery,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_Electronics,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_Fashion,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_Footwear,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_Grocery,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_Home & Kitchen,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_Mobile Accessories,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_Personal Care,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_Sports,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_demand_weight,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_past_is_failed_count,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_past_is_failed_rate,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_past_order_count,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+category_risk_score,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+cod_high_value_interaction,Risk interaction,Captures combined risk from multiple business signals.,Allowed feature. Built from pre-order/static data or historical past-only data.
+cod_location_risk_interaction,Risk interaction,Captures combined risk from multiple business signals.,Allowed feature. Built from pre-order/static data or historical past-only data.
+cod_preference,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_order_frequency_per_30d,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_partner_risk_interaction,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_past_avg_transaction_value,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_past_is_failed_count,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_past_is_failed_rate,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_past_is_returned_count,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_past_is_returned_rate,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_past_order_count,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_past_transaction_value_sum,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_return_propensity,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_risk_profile,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_segment_Bargain,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_segment_New,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_segment_Power,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_segment_Regular,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+customer_tenure_days,Customer behavior,"Captures customer reliability, frequency, tenure, or historical risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+delivery_sla_days,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+demand_index,Location/logistics,"Captures regional demand, delivery difficulty, and logistics risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+expansion_potential_score,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+failure_control_score,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+growth_score,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+high_value_flag,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
+inactive_days,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+is_churned,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+is_cod,Payment behavior,Captures payment method risk such as COD dependency.,Allowed feature. Built from pre-order/static data or historical past-only data.
+is_festival_season,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+is_fragile_or_fit_sensitive,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+is_weekend,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+location_past_is_failed_count,Location/logistics,"Captures regional demand, delivery difficulty, and logistics risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+location_past_is_failed_rate,Location/logistics,"Captures regional demand, delivery difficulty, and logistics risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+location_past_order_count,Location/logistics,"Captures regional demand, delivery difficulty, and logistics risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+location_risk_score,Location/logistics,"Captures regional demand, delivery difficulty, and logistics risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+log_transaction_value,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
+logistics_risk_score,Location/logistics,"Captures regional demand, delivery difficulty, and logistics risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+loyalty_tier_Bronze,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+loyalty_tier_Gold,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+loyalty_tier_Platinum,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+loyalty_tier_Silver,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+market_tier_Metro,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+market_tier_Tier 1,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+market_tier_Tier 2,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+monthly_capacity,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+monthly_order_growth_rate,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+multi_quantity_flag,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_failure_rate,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_health_score,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_health_segment_At-risk,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_health_segment_Champion,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_health_segment_Churned,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_health_segment_Stable,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_order_frequency_per_30d,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_past_avg_transaction_value,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_past_is_failed_count,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_past_is_failed_rate,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_past_is_returned_count,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_past_is_returned_rate,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_past_order_count,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_past_transaction_value_sum,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_sla_location_risk_interaction,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+partner_tenure_days,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+payment_method_COD,Payment behavior,Captures payment method risk such as COD dependency.,Allowed feature. Built from pre-order/static data or historical past-only data.
+payment_method_Credit Card,Payment behavior,Captures payment method risk such as COD dependency.,Allowed feature. Built from pre-order/static data or historical past-only data.
+payment_method_Debit Card,Payment behavior,Captures payment method risk such as COD dependency.,Allowed feature. Built from pre-order/static data or historical past-only data.
+payment_method_Net Banking,Payment behavior,Captures payment method risk such as COD dependency.,Allowed feature. Built from pre-order/static data or historical past-only data.
+payment_method_UPI,Payment behavior,Captures payment method risk such as COD dependency.,Allowed feature. Built from pre-order/static data or historical past-only data.
+payment_method_Wallet,Payment behavior,Captures payment method risk such as COD dependency.,Allowed feature. Built from pre-order/static data or historical past-only data.
+payment_method_past_is_failed_count,Payment behavior,Captures payment method risk such as COD dependency.,Allowed feature. Built from pre-order/static data or historical past-only data.
+payment_method_past_is_failed_rate,Payment behavior,Captures payment method risk such as COD dependency.,Allowed feature. Built from pre-order/static data or historical past-only data.
+payment_method_past_order_count,Payment behavior,Captures payment method risk such as COD dependency.,Allowed feature. Built from pre-order/static data or historical past-only data.
+product_return_proneness,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+product_risk_score,Product/category,"Captures product category, return tendency, and operational product risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+quantity,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
+quarter,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+rating_score,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+region_East,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+region_North,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+region_South,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+region_West,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+revenue_contribution_factor,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+sla_adherence_rate,Partner health,"Captures vendor quality, SLA discipline, health, or historical partner risk.",Allowed feature. Built from pre-order/static data or historical past-only data.
+sla_gap_vs_location_avg,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+sla_risk_flag,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+sla_score,Other engineered signal,Useful model input derived from available business data.,Allowed feature. Built from pre-order/static data or historical past-only data.
+transaction_dayofweek,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
+transaction_month,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
+transaction_value,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
+transaction_value_band_1201-2000,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
+transaction_value_band_301-700,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
+transaction_value_band_701-1200,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
+transaction_value_band_<=300,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
+transaction_value_band_>2000,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
+transaction_weekofyear,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
+transaction_year,Transaction value/time,"Captures value, quantity, time, seasonality, or order-level signal.",Allowed feature. Built from pre-order/static data or historical past-only data.
