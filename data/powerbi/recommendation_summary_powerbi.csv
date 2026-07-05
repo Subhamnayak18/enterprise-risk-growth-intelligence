@@ -1,0 +1,10 @@
+action_type,priority_band,recommendation_count
+Transaction Risk Intervention,Medium,38065
+Transaction Risk Intervention,High,7513
+Transaction Risk Intervention,Critical,1221
+Partner Health Intervention,Medium,141
+Partner Health Intervention,Critical,96
+Transaction Risk Intervention,Low,2
+Partner Health Intervention,Low,1
+Regional Growth Action,High,1
+Regional Growth Action,Medium,1

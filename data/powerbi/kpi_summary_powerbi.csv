@@ -1,0 +1,8 @@
+kpi,value,format_hint
+Total Transactions,100000.0,whole
+Total Transaction Value,133772599.28,currency
+Average Order Value,1337.7259928,currency
+Failure Rate,0.02981,percent
+COD Share,0.72249,percent
+Return Rate,0.17701,percent
+Revenue at Risk,4435845.379999999,currency

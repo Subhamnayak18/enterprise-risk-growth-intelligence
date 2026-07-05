@@ -1,0 +1,103 @@
+region,forecast_month,forecasted_demand,baseline_forecast,forecast_level,model_used,category,city
+East,2026-01-01,989,844,region,Prophet_or_fallback,,
+East,2026-02-01,887,722,region,Prophet_or_fallback,,
+East,2026-03-01,968,825,region,Prophet_or_fallback,,
+North,2026-01-01,1226,1031,region,Prophet_or_fallback,,
+North,2026-02-01,1108,897,region,Prophet_or_fallback,,
+North,2026-03-01,1184,1017,region,Prophet_or_fallback,,
+South,2026-01-01,1454,1227,region,Prophet_or_fallback,,
+South,2026-02-01,1275,1040,region,Prophet_or_fallback,,
+South,2026-03-01,1376,1163,region,Prophet_or_fallback,,
+West,2026-01-01,1355,1151,region,Prophet_or_fallback,,
+West,2026-02-01,1181,935,region,Prophet_or_fallback,,
+West,2026-03-01,1285,1059,region,Prophet_or_fallback,,
+,2026-01-01,277,242,category,Seasonal trend model,Beauty,
+,2026-02-01,240,194,category,Seasonal trend model,Beauty,
+,2026-03-01,271,237,category,Seasonal trend model,Beauty,
+,2026-01-01,57,49,category,Seasonal trend model,Books & Stationery,
+,2026-02-01,52,49,category,Seasonal trend model,Books & Stationery,
+,2026-03-01,57,52,category,Seasonal trend model,Books & Stationery,
+,2026-01-01,548,459,category,Seasonal trend model,Electronics,
+,2026-02-01,486,408,category,Seasonal trend model,Electronics,
+,2026-03-01,530,454,category,Seasonal trend model,Electronics,
+,2026-01-01,2280,1925,category,Seasonal trend model,Fashion,
+,2026-02-01,2020,1606,category,Seasonal trend model,Fashion,
+,2026-03-01,2170,1828,category,Seasonal trend model,Fashion,
+,2026-01-01,225,193,category,Seasonal trend model,Footwear,
+,2026-02-01,213,176,category,Seasonal trend model,Footwear,
+,2026-03-01,222,181,category,Seasonal trend model,Footwear,
+,2026-01-01,382,320,category,Seasonal trend model,Grocery,
+,2026-02-01,346,285,category,Seasonal trend model,Grocery,
+,2026-03-01,350,297,category,Seasonal trend model,Grocery,
+,2026-01-01,717,613,category,Seasonal trend model,Home & Kitchen,
+,2026-02-01,603,472,category,Seasonal trend model,Home & Kitchen,
+,2026-03-01,679,567,category,Seasonal trend model,Home & Kitchen,
+,2026-01-01,332,286,category,Seasonal trend model,Mobile Accessories,
+,2026-02-01,306,250,category,Seasonal trend model,Mobile Accessories,
+,2026-03-01,333,280,category,Seasonal trend model,Mobile Accessories,
+,2026-01-01,151,124,category,Seasonal trend model,Personal Care,
+,2026-02-01,135,116,category,Seasonal trend model,Personal Care,
+,2026-03-01,151,125,category,Seasonal trend model,Personal Care,
+,2026-01-01,55,42,category,Seasonal trend model,Sports,
+,2026-02-01,49,38,category,Seasonal trend model,Sports,
+,2026-03-01,50,43,category,Seasonal trend model,Sports,
+,2026-01-01,348,286,city,Seasonal trend model,,Ahmedabad
+,2026-02-01,303,222,city,Seasonal trend model,,Ahmedabad
+,2026-03-01,356,309,city,Seasonal trend model,,Ahmedabad
+,2026-01-01,418,343,city,Seasonal trend model,,Bengaluru
+,2026-02-01,365,292,city,Seasonal trend model,,Bengaluru
+,2026-03-01,373,316,city,Seasonal trend model,,Bengaluru
+,2026-01-01,215,200,city,Seasonal trend model,,Bhubaneswar
+,2026-02-01,190,156,city,Seasonal trend model,,Bhubaneswar
+,2026-03-01,223,194,city,Seasonal trend model,,Bhubaneswar
+,2026-01-01,232,194,city,Seasonal trend model,,Chandigarh
+,2026-02-01,214,183,city,Seasonal trend model,,Chandigarh
+,2026-03-01,216,182,city,Seasonal trend model,,Chandigarh
+,2026-01-01,256,208,city,Seasonal trend model,,Chennai
+,2026-02-01,235,184,city,Seasonal trend model,,Chennai
+,2026-03-01,248,208,city,Seasonal trend model,,Chennai
+,2026-01-01,188,154,city,Seasonal trend model,,Coimbatore
+,2026-02-01,167,138,city,Seasonal trend model,,Coimbatore
+,2026-03-01,202,165,city,Seasonal trend model,,Coimbatore
+,2026-01-01,220,183,city,Seasonal trend model,,Delhi
+,2026-02-01,188,152,city,Seasonal trend model,,Delhi
+,2026-03-01,214,180,city,Seasonal trend model,,Delhi
+,2026-01-01,339,290,city,Seasonal trend model,,Gurugram
+,2026-02-01,298,222,city,Seasonal trend model,,Gurugram
+,2026-03-01,317,284,city,Seasonal trend model,,Gurugram
+,2026-01-01,118,103,city,Seasonal trend model,,Guwahati
+,2026-02-01,112,85,city,Seasonal trend model,,Guwahati
+,2026-03-01,116,97,city,Seasonal trend model,,Guwahati
+,2026-01-01,371,328,city,Seasonal trend model,,Hyderabad
+,2026-02-01,329,280,city,Seasonal trend model,,Hyderabad
+,2026-03-01,344,292,city,Seasonal trend model,,Hyderabad
+,2026-01-01,220,182,city,Seasonal trend model,,Jaipur
+,2026-02-01,207,165,city,Seasonal trend model,,Jaipur
+,2026-03-01,220,190,city,Seasonal trend model,,Jaipur
+,2026-01-01,221,194,city,Seasonal trend model,,Kochi
+,2026-02-01,180,146,city,Seasonal trend model,,Kochi
+,2026-03-01,209,182,city,Seasonal trend model,,Kochi
+,2026-01-01,291,225,city,Seasonal trend model,,Kolkata
+,2026-02-01,279,247,city,Seasonal trend model,,Kolkata
+,2026-03-01,282,236,city,Seasonal trend model,,Kolkata
+,2026-01-01,215,182,city,Seasonal trend model,,Lucknow
+,2026-02-01,202,175,city,Seasonal trend model,,Lucknow
+,2026-03-01,217,181,city,Seasonal trend model,,Lucknow
+,2026-01-01,358,300,city,Seasonal trend model,,Mumbai
+,2026-02-01,315,258,city,Seasonal trend model,,Mumbai
+,2026-03-01,337,274,city,Seasonal trend model,,Mumbai
+,2026-01-01,132,121,city,Seasonal trend model,,Nagpur
+,2026-02-01,124,100,city,Seasonal trend model,,Nagpur
+,2026-03-01,132,104,city,Seasonal trend model,,Nagpur
+,2026-01-01,246,222,city,Seasonal trend model,,Patna
+,2026-02-01,207,156,city,Seasonal trend model,,Patna
+,2026-03-01,224,193,city,Seasonal trend model,,Patna
+,2026-01-01,295,263,city,Seasonal trend model,,Pune
+,2026-02-01,256,210,city,Seasonal trend model,,Pune
+,2026-03-01,269,232,city,Seasonal trend model,,Pune
+,2026-01-01,119,94,city,Seasonal trend model,,Ranchi
+,2026-02-01,99,78,city,Seasonal trend model,,Ranchi
+,2026-03-01,122,105,city,Seasonal trend model,,Ranchi
+,2026-01-01,222,181,city,Seasonal trend model,,Surat
+,2026-02-01,183,145,city,Seasonal trend model,,Surat
+,2026-03-01,191,140,city,Seasonal trend model,,Surat

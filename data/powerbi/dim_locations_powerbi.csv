@@ -1,0 +1,87 @@
+location_id,city,region,state,pincode,market_tier,demand_index,cod_preference,logistics_risk_score,avg_delivery_sla_days,expansion_potential_score
+LOC0001,Delhi,North,Delhi,720651,Metro,1.269,0.567,0.06,1.75,1.321
+LOC0002,Delhi,North,Delhi,720652,Metro,1.32,0.546,0.137,2.17,1.271
+LOC0003,Delhi,North,Delhi,720653,Metro,1.433,0.574,0.11,1.85,1.42
+LOC0004,Gurugram,North,Haryana,263569,Tier 1,1.094,0.58,0.358,2.8,0.812
+LOC0005,Gurugram,North,Haryana,263570,Tier 1,1.24,0.63,0.332,3.03,0.952
+LOC0006,Gurugram,North,Haryana,263571,Tier 1,1.181,0.627,0.21,2.4,1.051
+LOC0007,Gurugram,North,Haryana,263572,Tier 1,1.062,0.589,0.416,3.62,0.726
+LOC0008,Gurugram,North,Haryana,263573,Tier 1,1.231,0.628,0.27,2.83,1.022
+LOC0009,Jaipur,North,Rajasthan,134315,Tier 2,0.845,0.76,0.255,2.61,0.714
+LOC0010,Jaipur,North,Rajasthan,134316,Tier 2,1.002,0.714,0.394,3.06,0.708
+LOC0011,Jaipur,North,Rajasthan,134317,Tier 2,1.005,0.758,0.26,2.76,0.844
+LOC0012,Jaipur,North,Rajasthan,134318,Tier 2,0.799,0.7,0.283,2.79,0.653
+LOC0013,Lucknow,North,Uttar Pradesh,662068,Tier 2,0.956,0.742,0.279,2.59,0.785
+LOC0014,Lucknow,North,Uttar Pradesh,662069,Tier 2,0.81,0.783,0.385,2.99,0.579
+LOC0015,Lucknow,North,Uttar Pradesh,662070,Tier 2,1.001,0.789,0.246,2.87,0.855
+LOC0016,Lucknow,North,Uttar Pradesh,662071,Tier 2,0.871,0.764,0.32,2.5,0.68
+LOC0017,Chandigarh,North,Chandigarh,576232,Tier 2,1.054,0.797,0.389,3.24,0.749
+LOC0018,Chandigarh,North,Chandigarh,576233,Tier 2,0.788,0.674,0.203,2.62,0.706
+LOC0019,Chandigarh,North,Chandigarh,576234,Tier 2,0.845,0.751,0.414,3.27,0.579
+LOC0020,Chandigarh,North,Chandigarh,576235,Tier 2,1.067,0.647,0.547,4.01,0.59
+LOC0021,Mumbai,West,Maharashtra,360222,Metro,1.37,0.542,0.342,2.63,1.039
+LOC0022,Mumbai,West,Maharashtra,360223,Metro,1.345,0.612,0.064,1.82,1.393
+LOC0023,Mumbai,West,Maharashtra,360224,Metro,1.109,0.505,0.164,2.6,1.038
+LOC0024,Mumbai,West,Maharashtra,360225,Metro,1.16,0.586,0.456,3.32,0.747
+LOC0025,Mumbai,West,Maharashtra,360226,Metro,1.4,0.478,0.209,2.36,1.248
+LOC0026,Pune,West,Maharashtra,657773,Tier 1,1.124,0.601,0.12,1.92,1.102
+LOC0027,Pune,West,Maharashtra,657774,Tier 1,1.09,0.63,0.283,2.73,0.891
+LOC0028,Pune,West,Maharashtra,657775,Tier 1,1.005,0.609,0.194,1.95,0.911
+LOC0029,Pune,West,Maharashtra,657776,Tier 1,0.831,0.613,0.141,1.82,0.798
+LOC0030,Pune,West,Maharashtra,657777,Tier 1,0.923,0.705,0.12,1.68,0.904
+LOC0031,Ahmedabad,West,Gujarat,698605,Tier 1,1.268,0.661,0.628,4.08,0.599
+LOC0032,Ahmedabad,West,Gujarat,698606,Tier 1,1.02,0.689,0.362,3.08,0.753
+LOC0033,Ahmedabad,West,Gujarat,698607,Tier 1,1.057,0.7,0.174,2.05,0.978
+LOC0034,Ahmedabad,West,Gujarat,698608,Tier 1,1.099,0.669,0.216,2.13,0.971
+LOC0035,Ahmedabad,West,Gujarat,698609,Tier 1,1.107,0.656,0.403,3.08,0.772
+LOC0036,Surat,West,Gujarat,725007,Tier 2,1.082,0.657,0.343,2.88,0.819
+LOC0037,Surat,West,Gujarat,725008,Tier 2,1.111,0.699,0.382,3.32,0.797
+LOC0038,Surat,West,Gujarat,725009,Tier 2,0.984,0.829,0.389,3.43,0.7
+LOC0039,Surat,West,Gujarat,725010,Tier 2,0.927,0.732,0.344,3.19,0.701
+LOC0040,Nagpur,West,Maharashtra,269697,Tier 2,0.999,0.809,0.439,2.95,0.661
+LOC0041,Nagpur,West,Maharashtra,269698,Tier 2,0.751,0.739,0.368,3.06,0.55
+LOC0042,Nagpur,West,Maharashtra,269699,Tier 2,0.595,0.792,0.21,2.4,0.529
+LOC0043,Bengaluru,South,Karnataka,740604,Metro,1.507,0.565,0.451,3.61,0.978
+LOC0044,Bengaluru,South,Karnataka,740605,Metro,1.322,0.515,0.128,2.0,1.284
+LOC0045,Bengaluru,South,Karnataka,740606,Metro,1.508,0.52,0.157,1.96,1.421
+LOC0046,Bengaluru,South,Karnataka,740607,Metro,1.409,0.572,0.272,3.22,1.167
+LOC0047,Bengaluru,South,Karnataka,740608,Metro,1.481,0.486,0.137,1.76,1.426
+LOC0048,Hyderabad,South,Telangana,471794,Metro,0.867,0.582,0.086,1.74,0.879
+LOC0049,Hyderabad,South,Telangana,471795,Metro,1.276,0.552,0.28,2.63,1.047
+LOC0050,Hyderabad,South,Telangana,471796,Metro,1.183,0.613,0.272,2.14,0.98
+LOC0051,Hyderabad,South,Telangana,471797,Metro,1.159,0.588,0.228,2.73,1.011
+LOC0052,Hyderabad,South,Telangana,471798,Metro,1.395,0.584,0.467,3.25,0.882
+LOC0053,Chennai,South,Tamil Nadu,232463,Metro,0.934,0.626,0.135,1.81,0.901
+LOC0054,Chennai,South,Tamil Nadu,232464,Metro,1.048,0.567,0.445,3.21,0.687
+LOC0055,Chennai,South,Tamil Nadu,232465,Metro,1.074,0.551,0.29,2.99,0.87
+LOC0056,Chennai,South,Tamil Nadu,232466,Metro,1.382,0.693,0.178,2.27,1.274
+LOC0057,Kochi,South,Kerala,329401,Tier 2,0.702,0.596,0.445,2.85,0.46
+LOC0058,Kochi,South,Kerala,329402,Tier 2,0.69,0.674,0.248,2.44,0.588
+LOC0059,Kochi,South,Kerala,329403,Tier 2,0.673,0.66,0.29,3.37,0.545
+LOC0060,Kochi,South,Kerala,329404,Tier 2,0.764,0.629,0.346,3.06,0.576
+LOC0061,Kochi,South,Kerala,329405,Tier 2,0.814,0.649,0.241,2.63,0.699
+LOC0062,Coimbatore,South,Tamil Nadu,246492,Tier 2,0.884,0.756,0.437,3.15,0.586
+LOC0063,Coimbatore,South,Tamil Nadu,246493,Tier 2,0.709,0.739,0.206,1.98,0.634
+LOC0064,Coimbatore,South,Tamil Nadu,246494,Tier 2,0.821,0.692,0.305,3.01,0.652
+LOC0065,Coimbatore,South,Tamil Nadu,246495,Tier 2,0.888,0.702,0.618,4.46,0.428
+LOC0066,Kolkata,East,West Bengal,705955,Metro,1.107,0.627,0.273,2.81,0.915
+LOC0067,Kolkata,East,West Bengal,705956,Metro,0.946,0.7,0.308,2.75,0.749
+LOC0068,Kolkata,East,West Bengal,705957,Metro,1.133,0.705,0.204,2.5,1.016
+LOC0069,Kolkata,East,West Bengal,705958,Metro,0.92,0.64,0.25,2.33,0.782
+LOC0070,Kolkata,East,West Bengal,705959,Metro,1.143,0.684,0.238,2.34,0.986
+LOC0071,Bhubaneswar,East,Odisha,463635,Tier 2,0.839,0.722,0.332,3.23,0.644
+LOC0072,Bhubaneswar,East,Odisha,463636,Tier 2,0.791,0.737,0.427,3.47,0.532
+LOC0073,Bhubaneswar,East,Odisha,463637,Tier 2,0.7,0.79,0.704,4.91,0.277
+LOC0074,Bhubaneswar,East,Odisha,463638,Tier 2,0.844,0.709,0.202,2.48,0.758
+LOC0075,Bhubaneswar,East,Odisha,463639,Tier 2,0.895,0.798,0.308,2.37,0.709
+LOC0076,Patna,East,Bihar,148423,Tier 2,0.66,0.869,0.263,2.67,0.552
+LOC0077,Patna,East,Bihar,148424,Tier 2,0.722,0.859,0.286,2.57,0.588
+LOC0078,Patna,East,Bihar,148425,Tier 2,1.019,0.824,0.384,2.63,0.73
+LOC0079,Patna,East,Bihar,148426,Tier 2,0.829,0.78,0.315,3.0,0.65
+LOC0080,Patna,East,Bihar,148427,Tier 2,0.618,0.847,0.636,4.07,0.287
+LOC0081,Ranchi,East,Jharkhand,502067,Tier 2,0.627,0.827,0.391,3.44,0.445
+LOC0082,Ranchi,East,Jharkhand,502068,Tier 2,0.693,0.752,0.281,2.28,0.567
+LOC0083,Ranchi,East,Jharkhand,502069,Tier 2,0.64,0.767,0.662,4.49,0.28
+LOC0084,Guwahati,East,Assam,232643,Tier 2,0.731,0.91,0.612,3.94,0.356
+LOC0085,Guwahati,East,Assam,232644,Tier 2,0.645,0.873,0.232,2.41,0.56
+LOC0086,Guwahati,East,Assam,232645,Tier 2,0.601,0.823,0.465,3.4,0.382
