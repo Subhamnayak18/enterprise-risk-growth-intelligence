@@ -1,0 +1,2 @@
+baseline_failure_rate,expected_relative_reduction,expected_treatment_failure_rate,alpha,power,required_sample_size_per_group,required_total_sample_size,available_eligible_transactions,sample_size_status
+0.047,0.2,0.0376,0.05,0.8,7188,14376,44593,Enough data

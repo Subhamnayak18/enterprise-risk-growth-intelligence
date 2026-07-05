@@ -1,0 +1,10 @@
+action_type,priority_band,actions,avg_priority_score
+Partner Health Intervention,Critical,96,95.0
+Partner Health Intervention,Low,1,40.0
+Partner Health Intervention,Medium,141,43.57
+Regional Growth Action,High,1,73.98
+Regional Growth Action,Medium,1,66.85
+Transaction Risk Intervention,Critical,1221,103.08
+Transaction Risk Intervention,High,7513,74.01
+Transaction Risk Intervention,Low,2,40.0
+Transaction Risk Intervention,Medium,38065,58.73

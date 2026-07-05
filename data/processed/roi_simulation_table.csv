@@ -1,0 +1,13 @@
+scenario,monthly_orders,high_or_medium_risk_share,intervention_orders,assumed_failure_rate_in_intervention_pool,prevention_rate,avg_failed_transaction_cost,intervention_cost_per_order,expected_prevented_failures,gross_savings,intervention_cost,net_savings,roi_pct
+Current synthetic dataset scale,4167,0.468,1950,0.05,0.18,90,8,18,1578.28,15601.58,-14023.31,-89.88
+Current synthetic dataset scale,4167,0.468,1950,0.05,0.2,90,8,19,1753.64,15601.58,-13847.94,-88.76
+Current synthetic dataset scale,4167,0.468,1950,0.05,0.22,90,8,21,1929.0,15601.58,-13672.58,-87.64
+Startup scale,50000,0.468,23400,0.05,0.18,90,8,210,18937.8,187204.0,-168266.2,-89.88
+Startup scale,50000,0.468,23400,0.05,0.2,90,8,234,21042.0,187204.0,-166162.0,-88.76
+Startup scale,50000,0.468,23400,0.05,0.22,90,8,257,23146.2,187204.0,-164057.8,-87.64
+Mid-size marketplace scale,250000,0.468,117002,0.05,0.18,90,8,1052,94689.0,936020.0,-841331.0,-89.88
+Mid-size marketplace scale,250000,0.468,117002,0.05,0.2,90,8,1169,105210.0,936020.0,-830810.0,-88.76
+Mid-size marketplace scale,250000,0.468,117002,0.05,0.22,90,8,1286,115731.0,936020.0,-820289.0,-87.64
+Large enterprise scale,1000000,0.468,468010,0.05,0.18,90,8,4208,378756.0,3744080.0,-3365324.0,-89.88
+Large enterprise scale,1000000,0.468,468010,0.05,0.2,90,8,4676,420840.0,3744080.0,-3323240.0,-88.76
+Large enterprise scale,1000000,0.468,468010,0.05,0.22,90,8,5144,462924.0,3744080.0,-3281156.0,-87.64

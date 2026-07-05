@@ -1,0 +1,8 @@
+metric_type,metric,definition,desired_direction,decision_use
+Primary,Failure rate,Failed orders / eligible orders,Should decrease,Scale if treatment decreases failure rate meaningfully
+Secondary,Prepaid conversion rate,Prepaid orders / treatment orders,Should increase,Shows whether nudge changes payment behavior
+Secondary,Delivery success rate,Delivered orders / eligible orders,Should increase,Confirms operational improvement
+Secondary,Net savings,Prevented failure cost - intervention cost,Should be positive,Validates business value
+Guardrail,Customer drop-off rate,Dropped orders / eligible orders,Should not increase materially,Prevents harming conversion
+Guardrail,Cancellation rate,Cancelled orders / eligible orders,Should not increase materially,Checks customer friction
+Guardrail,Conversion rate,Completed orders / eligible users,Should remain stable,Protects revenue growth
