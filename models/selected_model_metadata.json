@@ -1,0 +1,10 @@
+{
+  "selected_model": "XGBoost",
+  "selected_threshold": 0.15999999999999998,
+  "business_rule": "Recall prioritized because missing true failures is expensive.",
+  "risk_thresholds": {
+    "High Risk": ">= 0.70",
+    "Medium Risk": "0.40 to 0.69",
+    "Low Risk": "< 0.40"
+  }
+}

@@ -1,0 +1,4 @@
+model_name,threshold,auc_roc,precision,recall,f1_score,true_negative,false_positive,false_negative,true_positive,business_note
+XGBoost,0.16,0.5566,0.0366,0.812,0.0701,5127,14208,125,540,Recall prioritized because missing real failures is costly.
+Logistic Regression,0.475,0.6299,0.0442,0.7128,0.0832,9084,10251,191,474,Recall prioritized because missing real failures is costly.
+Random Forest,0.28,0.6007,0.044,0.7083,0.0828,9090,10245,194,471,Recall prioritized because missing real failures is costly.

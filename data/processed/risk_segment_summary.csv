@@ -1,0 +1,4 @@
+risk_segment,transactions,actual_failures,avg_failure_probability,total_transaction_value,actual_failure_rate
+High Risk,1221,308,0.73126495,2528025.09,0.25225225225225223
+Low Risk,53199,643,0.25610542,66298878.41,0.012086693358897723
+Medium Risk,45580,2030,0.5173232,64945695.78,0.04453707766564283
